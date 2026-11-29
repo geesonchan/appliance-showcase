@@ -11440,6 +11440,8 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
 - **The full suite takes 1 h 45 to 1 h 56; a run is planned as 2 hours.** *(Leo, 2026-11-20: 「全套测试可以按 2 小时排，
   写出最近三次全套测试的实际用时和各是哪一轮，作为这个数的出处。」; written 2026-11-22, Leo, 2026-11-22: 「计划第 14 节的文档更正现在做完」.)* The last three, each
   green with no sleep or standby in the system log (each round's own entry):
+  - **129 min 18 s**: item 12e-3 (`e600893`), 2026-11-25 12:44:22-14:53:40, 209 files (vitest's own duration 7,739 s).
+    *(Added 2026-11-28, the fifth; the five are 1 h 45 to 2 h 09, inside the 2 h 15 a run is planned as.)*
   - **120 min 46 s**: item 12e-2 (`5ead543`), 2026-11-22 14:29:24-16:30:10, 206 files (vitest's own duration
     7,226 s). *(Added 2026-11-22, the fourth.)*
   - **105 min 30 s**: items 12e and 12d-2 (`3b2780a`), 2026-11-19 19:03:29-20:48:59, 205 files.
@@ -12187,7 +12189,8 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
   - Live: 9 `1ea029b`; 10 `7200b1e`; 11 `b139163`; 12's 1st, 2nd and 4th points `479f19e`; 12a `376ce18`;
     12b `4f4351b`; 12c and 12d `5d25826`; 12d-2 and 12e `3b2780a` (live 2026-11-19, main chunk `index-Dg86V8ob.js`);
     the handoff after them, docs only, `769657a` (live 2026-11-19, main chunk `index-D1M0qFzm.js`; 12e, "Shipped");
-    12e-2 `5ead543` (live 2026-11-22, main chunk `index-CQMwut6v.js`; 12e-2, "Shipped").
+    12e-2 `5ead543` (live 2026-11-22, main chunk `index-CQMwut6v.js`; 12e-2, "Shipped");
+    12e-3 `e600893` (live 2026-11-25, main chunk `index-CZR_yaR4.js`; 12e-3, "Shipped").
   - 12e-2, the camera off centre after a model swap — live, `5ead543` (2026-11-22; built to its formal plan,
     `docs/plans/item12e2-2026-11-19/item12e2-formal-plan.md`; 12e-2, "Shipped"). *(Until 2026-11-22: "next; waits for CC's read-only
     plan (reproduction, cause, which version brought it, cameraKeep's gaps, before and after shots, a prototype
@@ -12197,12 +12200,21 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     **the next round's first step checks them and writes them under 12e-2's "Shipped"** (Leo, 2026-11-22: 「写一条待办：
     这一次收尾提交自己的部署和 20 个文件对比，由下一轮开工第一步核对后补记。」).
     *Done 2026-11-23: see 12e-2's "Shipped".*
-  - 12e-3, the inch marks made one — split out of 12e-2 (Leo, 2026-11-20); **its turn now**, 12e-2 being live; waits
-    for Leo's choice of which inch mark to write, and no plan before it (Leo, 2026-11-22: 「12e-3 先不要写计划，等我定英寸号用
-    哪种写法。」). *(Until 2026-11-22: "waits for 12e-2, then a plan first and Leo's choice of mark and form"; before
-    that: "The inch marks in the dictionaries made one — with 12e-2; waits for CC's count of ″ and ", then Leo's
-    choice.")*
-  - 12f, every figure for a circuit on the page — not started; waits for CC's read-only plan, then Leo's choice of words.
+  - 12e-3, the inch marks made one — live, `e600893` (2026-11-25, main chunk `index-CZR_yaR4.js`; built to its formal
+    plan, `docs/plans/item12e3-2026-11-23/item12e3-formal-plan.md`; D25; 12e-3, "Shipped"). *(Until 2026-11-25: "its
+    turn now, 12e-2 being live; waits for Leo's choice of which inch mark to write, and no plan before it"; before that:
+    "waits for 12e-2, then a plan first and Leo's choice of mark and form", and "The inch marks in the dictionaries made
+    one — with 12e-2; waits for CC's count of ″ and ", then Leo's choice.")*
+  - The release commit after 12e-3 (docs only: 12e-3's "Shipped", this list, the full suite's time) — its own deploy and
+    its twenty files against the live site are not written down, since a commit cannot hold its own release; **the next
+    round's first step checks them and writes them under 12e-3's "Shipped"** (Leo, 2026-11-28: 「写一条待办：这一次上线记录提交自己的部署和 20
+    个文件对比，由下一轮开工第一步核对后补记。」).
+  - 12f, every figure for a circuit on the page — **its turn now**, 12e-3 being live. CC's read-only plan is written, a
+    first draft of 2026-11-24, kept local and not in the repository
+    (`docs/plans/item12f-2026-11-20/raw/plan-2026-11-24/item12f-plan-draft1b.md`, corrected the same day; the version
+    before the correction beside it, `item12f-plan-draft1.md`); it waits for Leo's answers to its questions F1 to F11
+    and for him to confirm, one by one, the twenty opening currents with no source found (「请逐条认」). Nothing in it
+    decided. *(Until 2026-11-28: "not started; waits for CC's read-only plan, then Leo's choice of words.")*
     *Note, 2026-11-23: a read-only list of every current on the page was made 2026-11-20 (at `769657a`; four places
     checked by CC, the rest as a read-only helper reported them) and sent to Leo with 12e-2's fourth draft. Kept local,
     not in the repository (`docs/plans/item12f-2026-11-20/raw/`, two files). It is not the plan item 12f asks for: no
@@ -13750,6 +13762,32 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
       **2 quotation marks**, not inch marks (`"{raw}"` in `refusal.notALength` and `refusal.notAChoice`); and **6 more
       lines found** in the first draft (two `&quot;` in JSX, four written and then taken off by a regex) were taken into
       this round (Leo, 2026-11-24: 「新找到的 6 行放进这一轮。」).*
+      - **Shipped: `e600893`** (2026-11-25; Leo, 2026-11-25: 「新预览我看过了，可以。」, after the local preview `index-BLRZo1dK.js`,
+        and 「可以提交。」). The full suite 12:44:22-14:53:40, exit 0: 209 files, 5,188 passed, 0 failed; vitest's own duration
+        7,739 s, two hours and nine minutes, inside the 2 h 15 a run is planned as; no event 42, 506, 507, 107, 187, 1,
+        41 or 6008 in the system log from 12:44. It ran on the 418 files under `src/`, `tests/`, `scripts/` and `data/`,
+        each the same by checksum at its start, at its end and before the commit (15:59:29); the documents in the commit
+        last changed 12:42:32, before its start. Committed by path, 16:02:12-16:02:13 (79 files: the 67 entries of `git
+        status`, the round's folder as its 13 files; the pictures 11 files, 1,646,734 bytes; `raw/` kept local). Then a
+        fresh worktree of the commit, with its own `npm ci`: `npm ci` 16:02:26-16:02:34, `npm run test:unit`
+        16:02:34-16:03:19 (156 files, 4,713 passed), `npm run build` 16:03:19-16:03:41, each exit 0. Pushed
+        16:03:47-16:03:51, exit 0 (`e601271..e600893`). Pages run 45725991278: build 16:03:56-16:05:31 and deploy
+        16:05:35-16:05:45 (local time, GitHub's record), each a success. Built at `e600893` with the counter's address
+        (16:05:57-16:06:17, exit 0): `index-CZR_yaR4.js`, 741,064 bytes. Compared with the twenty files fetched from the
+        live site (16:06:24-16:06:32): **twenty of twenty the same byte for byte**. Against `e601271`'s live files
+        (fetched 2026-11-23) only the main chunk and `index.html` differ; the other 18 are the same byte for byte. Seen
+        on the live site by Leo on a computer, on an iPhone and copied into WeChat (Leo, 2026-11-28:
+        「线上可以。电脑、苹果手机、复制到微信三样我都看过。」). The logs and the comparison's output are local, under
+        `docs/plans/item12e3-2026-11-23/raw/` (`build-2026-11-24`, `docs-2026-11-25`, `full-2026-11-25`,
+        `release-e600893`), not committed.
+        The pictures, in `docs/plans/item12e3-2026-11-23/small/` (11 files, 1,646,734 bytes; the originals kept local):
+        the prototype beside `e601271` at 1440, 767 and 390 (`12e3-proto-1440.jpg`, `12e3-proto-767.jpg`,
+        `12e3-proto-390.jpg`); the words beside the dimension lines without and with ″, in English and Chinese, at 1440,
+        767 and 390 (`12e3-note-1440.jpg`, `12e3-note-767.jpg`, `12e3-note-390.jpg`); TCM24PS's filler each side in D's
+        list, `e601271`'s 0.8" and the prototype's 7/8″, 13/16″ and 27/32″ (`12e3-filler-27-32.jpg`); a figure under an
+        inch written 3/4″, `e601271` beside the prototype (`12e3-under-an-inch.jpg`); and the round's build beside
+        `e601271`: the words beside the dimension lines in English and in Chinese (`12e3-built-install-notes-en.jpg`,
+        `12e3-built-install-notes-zh.jpg`) and the refrigerator's models (`12e3-built-fridge-card.jpg`).
   12f. **Every figure for a circuit on the page, against the manuals and the shop's practice** *(registered
       2026-11-18; numbered 12f, after 12e)*. Found in 12c/12d's round: D on one wall with PODS302B or PO302W, the
       install list's 「240V 50A」 (the opening's circuit, wired for MEM301WS) against the rough-in's 40A (the oven's).
