@@ -165,6 +165,11 @@ what it shows, on their own (the fourth since U-2, the fifth since 2026-11-12, b
    drawn solid, and then the back wall slider stepped, round 81's own check in
    the swapped room.
 
+   *Note, 2026-11-30 (item 13; Leo, 2026-11-30: 「换过型号、镜头还停在那个位置时，再点一次已选中的不算重建；之后关卡片，镜头回重置视角。」):
+   a tap on the package, a layout choice or the model already chosen builds no room and ends nothing. The camera
+   still stands where the swap put it, nothing is faded there, and closing the card then takes it to the reset
+   view. "A room built again" above is a room that changed; until item 13 such a tap counted as one.*
+
 *Amended 2026-10-12 (round 94), Leo: a page opened from a share link starts
 at the default view, and that is the page loading — not a fourth reason for
 the camera to move.* The link carries no view (D23); the kitchen it carries is
@@ -1841,6 +1846,9 @@ sketches and Leo's decisions are `docs/plans/round-80-interface-plan.md`
   to the reset view — by the card's close button or by a click on the bare scene.
   Closing it at any other time moves no camera, as before; `tests/modelCard.test.ts`
   still holds that.*
+  *Note, 2026-11-30 (item 13): a tap on the package, a layout choice or the model already chosen changes nothing,
+  the card included (Leo, 2026-11-30: 「再点一次已选中的套餐，完全不动，卡片也不关。」). Closing the card after such a
+  tap moves the camera as it would have without it: to the reset view just after a swap, nowhere otherwise.*
 - `tests/modelCard.test.ts`, sixteen cases: the card and the list offer the
   same models, refused the same way, for every machine in every package, on a
   desktop by mouse and on a phone by touch; a pick from the card is a pick from
@@ -12209,6 +12217,7 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     its twenty files against the live site are not written down, since a commit cannot hold its own release; **the next
     round's first step checks them and writes them under 12e-3's "Shipped"** (Leo, 2026-11-28: 「写一条待办：这一次上线记录提交自己的部署和 20
     个文件对比，由下一轮开工第一步核对后补记。」).
+    *Done 2026-11-30: see 12e-3's "Shipped".*
   - 12f, every figure for a circuit on the page — **its turn now**, 12e-3 being live. CC's read-only plan is written, a
     first draft of 2026-11-24, kept local and not in the repository
     (`docs/plans/item12f-2026-11-20/raw/plan-2026-11-24/item12f-plan-draft1b.md`, corrected the same day; the version
@@ -12219,7 +12228,17 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     checked by CC, the rest as a read-only helper reported them) and sent to Leo with 12e-2's fourth draft. Kept local,
     not in the repository (`docs/plans/item12f-2026-11-20/raw/`, two files). It is not the plan item 12f asks for: no
     manual read page by page, no largest breaker, no wordings.*
+    *Note, 2026-11-30: item 13 goes first; 12f waits until Leo has answered (Leo, 2026-11-30: 「第 13 项先做，12f 等我答完再做。」).
+    Since 2026-11-29 its questions carry the page's own examples, a prototype of 甲, 乙 and 丙 is local (not in the
+    repository), and the twenty currents are an answer sheet; still nothing in it decided.*
   - 13, tapping what is already chosen rebuilds the room — not started; waits for its turn (a plan first).
+    *Note, 2026-11-30: its turn now, before 12f (Leo, 2026-11-30: 「第 13 项先做，12f 等我答完再做。」); its plan answered by
+    Leo the same day (item 13, below).*
+    *Note, 2026-12-01: built to its formal plan (`docs/plans/item13-2026-11-29/item13-formal-plan.md`) in
+    `src/store/useAppStore.ts` alone: the package and the model already chosen, and the nine layout choices (not the
+    sliders' figures), tapped again, change nothing. Seen by Leo in a local preview, main chunk `index-CblLwoPy.js`
+    (local: `docs/plans/item13-2026-11-29/raw/steps.log`; Leo, 2026-12-01: 「预览可以。」); the full suite, the commit
+    and its release to come. The sliders' own rebuild is 13-2, below.*
   - 12a-2, the U's right leg without an under-cabinet light — a first draft of its plan (2026-11-16); waits for its
     turn and Leo's answers.
   - 14, point 9 (the hood over a professional range) — on hold; waits for Leo's rule. Point 7 decided (2026-11-13),
@@ -13665,6 +13684,17 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
           proof for these four states says: the 3D canvas the same to the pixel, the labels in the same places with
           the same text (Leo, 2026-11-22). Not a failure of the round (Leo); the cause not looked into. A close-up:
           `docs/plans/item12e2-2026-11-19/small/12e2-label-lettering-run-to-run.jpg`. Not fixed.
+        - **One canvas pixel in D's one-wall install view comes out in one of two colours from one shot to the next:
+          the third known jitter.** *(Registered 2026-12-01, Leo: 「(810, 412) 那个像素登记成已知的第三种抖动。」)* The canvas
+          pixel (810, 412) of `D-one-wall-install` — (846, 468) on the whole screen, the canvas lying at (36, 56) — is
+          (153, 157, 152) or (154, 158, 153). Found in item 13's proof (the 30 default rooms, every overlay hidden), in
+          the fix's first shot alone. Shot again five times on each build, alternated (2026-12-01, 01:50:05-01:55:25):
+          on the canvas the lighter colour in 8b5c5fd's third shot and the fix's first; on the whole screen in
+          8b5c5fd's fifth; no other pixel differing in any of the 45 pairs of either. **8b5c5fd's own build does it
+          too.** The two known before it: the one screen pixel at (144, 225), and a pin label's lettering (above).
+          Local: `docs/plans/item13-2026-11-29/raw/pixel5/pixel5.out` and its twenty pictures,
+          `overnight-2026-12-01-task1.md`. When it shows, a second shot confirming it is enough, as for the other two
+          (Leo, 2026-12-01: 「出现了补拍确认即可，和前两种一样。」).
         - **At a fly-in, a pin label can stand under the card, the desktop's list rail or the phone's Appliances /
           Configure buttons** *(registered with item 12e-2, from its formal plan, section 5.2; Leo, 2026-11-20: not
           this round)*. Measured on the live code (769657a) in 12e-2's fifth draft, 45 fly-ins at each width, a label
@@ -13677,6 +13707,19 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
           The card is a keep-out, and the labels move off it as far as they can; the rail's strip and the two phone
           buttons are not keep-outs. 12e-2 changes none of this. When its turn comes: a plan first, and Leo's word on
           what to mark.
+          *Note, 2026-12-01 (from an overnight check; Leo: 「第三件新查出的两件，在各自的登记旁加注明，原文不改。」): on
+          8b5c5fd, 12e-2's probe run again unchanged gives the counts above (the card at 7, 2 and 3 fly-ins, the
+          rail's strip at 7), but nearly every label it counts is one the page has already hidden: a label off the
+          screen or behind something is set to opacity 0 with pointer-events none (`PinProjector.tsx`), which
+          `elementFromPoint` looks through, and the probe tests only `display` and `visibility`. Run again recording
+          each label's opacity, of 135 fly-ins two labels that show stand covered: at 767, E's L flown to the hood,
+          the cooktop's label under the card's top edge (15 of its 16 px); at 1440, C's L flown to the refrigerator,
+          the range's label under another label. None that shows stands under the rail's strip or the phone's two
+          buttons, in any state. The 767 one has round 88's cause ("A pin label can stay under a full-height model
+          card"): a label moves only up or down, and at its X the card, machines, another label and the mode row
+          block the whole height, so `nearestFree` leaves it where it was — measured here on a card that is not full
+          height. Whether 769657a's counts took in hidden labels too was not checked. Local:
+          `docs/plans/registered-four-2026-12-01/raw/task3-four.md`, `probe24op-*`, `probe2b-e767.json`.*
         - **"Specified" on the card can be read as the package's own model, which it is not** *(registered with item
           12e-2, from its formal plan, section 5.3; Leo, 2026-11-20: the word is his to choose)*. The tag marks the
           model the opening holds now (`appliance.id === current.id`, `src/ui/ModelCard.tsx`) and moves with every
@@ -13699,6 +13742,19 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
           leave part of it behind. **Not tried with a finger on a phone.** 12e-2's tests wait for the camera to stop
           after a list row is pressed and before the list is closed, so this does not reach them. When its turn comes:
           try it on a phone first, then a plan.
+          *Note, 2026-12-01 (Leo: 「第三件新查出的两件，在各自的登记旁加注明，原文不改。」): tried on 8b5c5fd at 1440 (the
+          list rail), 767 by the mouse and by a finger, and 390 by a finger: A's L, the dishwasher from the list, the
+          list closed 100, 300 or 1500 ms after the press, three times each. Lower at 767 (both) and 390, by 1.296 ft
+          and 2.371 ft, the same every time; not at 1440. **Not only a close mid-flight:** flown to from the list, the
+          camera stops lower than the same fly-in from the pin label even when the list is closed after the camera has
+          stopped (0.712 ft at 767, 1.303 ft at 390), and 2.008 / 3.674 ft lower when closed mid-flight. The cause,
+          checked by arithmetic, the code not changed: the fly-in writes the camera's whole pose every frame from a
+          destination that carries the sheet's offset as it was when the fly-in started (`startTween`), while the
+          offset is added as a change from the frame before and recorded as applied (`appliedOffset`); the two
+          disagree, and closing the sheet takes off only what is recorded. Worked out from the measured canvas, zoom
+          and camera, all three gaps come within 0.0003 ft of what was measured. Not mended. Local:
+          `docs/plans/registered-four-2026-12-01/raw/task3-four.md`, `probe3-listclose.json`, `probe3b-label.json`,
+          `probe3-residual.out`.*
         - **Four window lines would print `{wallKey}` with its braces.** *(Leo, 2026-11-25: 「{wallKey} 只登记，这一轮不修。」)*
           `{wallKey}` in four dictionary lines (`refusal.windowBlocked`, `refusal.windowGap`,
           `refusal.sinkFromWindow`, `suggestion.dropWindow`) is never filled — `sayWith` passes the wall's name as
@@ -13788,6 +13844,18 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
         inch written 3/4″, `e601271` beside the prototype (`12e3-under-an-inch.jpg`); and the round's build beside
         `e601271`: the words beside the dimension lines in English and in Chinese (`12e3-built-install-notes-en.jpg`,
         `12e3-built-install-notes-zh.jpg`) and the refrigerator's models (`12e3-built-fridge-card.jpg`).
+      - **The release commit's own release: `8b5c5fd`** (docs only; checked as the next round's first step, 2026-11-29
+        to 30; Leo, 2026-11-28: 「写一条待办：这一次上线记录提交自己的部署和 20 个文件对比，由下一轮开工第一步核对后补记。」). Before the push, CI's three
+        commands in a fresh worktree of `8b5c5fd`, 2026-11-28: `npm ci` 22:16:05-22:16:15, `npm run test:unit`
+        22:16:15-22:17:06 (156 files, 4,713 passed), `npm run build` 22:17:06-22:17:29, each exit 0; pushed
+        22:17:34-22:17:37 (`e600893..8b5c5fd`). Pages run 46232820974: build 22:17:41-22:18:45 and deploy
+        22:18:49-22:18:59 (local time, GitHub's record), each a success. Built at `8b5c5fd` with the counter's address in
+        a fresh worktree with its own `npm ci` (2026-11-29 23:59:39 to 2026-11-30 00:00:02, exit 0): `index-D4PbL4cQ.js`,
+        741,064 bytes. Compared with the twenty files fetched from the live site (2026-11-30 00:00:03-00:00:11): **twenty
+        of twenty the same byte for byte**. Against `e600893`'s live files (fetched 2026-11-25) only the main chunk and
+        `index.html` differ; the other 18 are the same byte for byte. The output is local, under
+        `docs/plans/item12e3-2026-11-23/raw/live-check-2026-11-29/`, not committed; the CI and push logs are local too,
+        under `docs/plans/item12e3-2026-11-23/raw/release-record-2026-11-28/` (`ci.log`, `steps.log`).
   12f. **Every figure for a circuit on the page, against the manuals and the shop's practice** *(registered
       2026-11-18; numbered 12f, after 12e)*. Found in 12c/12d's round: D on one wall with PODS302B or PO302W, the
       install list's 「240V 50A」 (the opening's circuit, wired for MEM301WS) against the rough-in's 40A (the oven's).
@@ -13807,6 +13875,24 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
       *Note, 2026-11-23: the list of 2026-11-20 has twenty opening currents with no source found; they wait for Leo one
       by one (the list's 「请逐条认」), none to be inferred from another.*
   13. **13**: tapping the package, layout or hood already chosen rebuilds the whole room;
+      - **Leo's answers, 2026-11-30** (to the first draft of its plan, 2026-11-29), word for word:
+        1 「再点一次已选中的套餐，完全不动，卡片也不关。」 2 「换过型号、镜头还停在那个位置时，再点一次已选中的不算重建；之后关卡片，
+        镜头回重置视角。」 3 「只在 store 一处挡，按钮上不另挡。」 4 「滑杆拖回原来的数，这一轮只查不修；有同样的毛病就另登记。」
+        5 「分享链接用现有三条测试证明不变就够。」 6 「再点一次已选中的套餐，退回的提示留着。」
+      - **Leo's three confirmations, 2026-11-30** (his second message that day, to the formal plan), word for word:
+        「setLayout 只挡 9 个布局选项，不挡滑杆的数。」 「选机型的挡管所有开口，前提是证明别的开口行为不变。」 「D1 第三条不另加注明。」
+  13-2. **A wall slider held at the shortest length that fits builds the room again on every move** *(registered
+      2026-11-30, found by item 13's slider check; Leo, 2026-11-30: 「滑杆拖回原来的数，这一轮只查不修；有同样的毛病就另登记。」)*.
+      Dragging the back wall's thumb on past the shortest length the room fits at, or pressing the left arrow at the
+      left wall's end, hands `setLayout` the same length each time (`src/ui/primitives.tsx` line 137 puts a value
+      under `feasible.minIn` back to it), and the room is built again for it. Measured at 1440 on D's L, the real
+      mouse and keys, on 8b5c5fd and with item 13's guard alike (the guard covers the nine layout choices, not the
+      sliders' figures): the back wall dragged past its shortest and moved to and fro there, 35 input events and the
+      room built 35 times, the length changed by 5 of them; the left wall at its end, Home and then the left arrow
+      five times, 6 input events and 6 builds, the length changed by 1. Dragged away and back to the same length, a
+      slider builds only when the length changes (the back wall 24 events, 12 builds; the island's length 4 and 4).
+      (Local: `docs/plans/item13-2026-11-29/raw/slider-old.json`, `slider-new.json`, `slider-detail-*.json`.) Registered,
+      not mended.
   12a-2. **A U's right leg has no under-cabinet light: at night its strip is much darker than the back
       wall's** *(registered 2026-11-15; named 12a-2 so that 12b keeps its name)*. Leo's words: 「U 型右段
       没有柜下灯条，夜晚那一条墙比后墙暗很多。」 His order: 「只登记，不动手……顺序排在 12a 之后、12b 之前，写进顺序那一处。
@@ -15338,6 +15424,23 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     (53,447 ms). The first, 00:27:41-01:55:42, green too (53,552 ms).
   - Not this round's: it drags A's back wall, and A has no oven tower. The system log
     shows no sleep in any of the three runs. Not investigated further.
+- **A phone case of fadeRebuild went red once: the back wall slider, the Layout tab not reached.** *(Registered
+  2026-12-01, Leo: 「fadeRebuild 手机拖后墙滑杆那一条，2026-11-30 红过一次，之后两个构建各单独跑 5 次都过，原因没查到。登记成偶发，
+  不算通过，也不挡这一轮。」)*
+  - **The test**: `tests/fadeRebuild.test.ts`, "a room rebuilt while cabinets are faded > draws no faded cabinet
+    solid, dragging the back wall slider, on a phone with touch" (not the CPU-slowed case registered above).
+  - **The run**: item 13's nearby browser tests, the file alone on the fix's build (`index-CblLwoPy.js`), 2026-11-30
+    22:04:21-22:22:38, 23 of 24 passed.
+  - **The error, as printed**: `step "5 the Back wall slider": locator.scrollIntoViewIfNeeded: Timeout 30000ms
+    exceeded.`, the page `{"sheetTab":null,"rightTab":"look","backWallSliders":[]}`: step 4's tap on the Layout tab
+    was not taken. Its steps tap nothing already chosen.
+  - **Alone, ten times, green** (2026-12-01, a copy of 8b5c5fd, the case's full name anchored at both ends): on
+    8b5c5fd's build 5 of 5 (01:40:12-01:44:52), on the fix's 5 of 5 (01:45:05-01:49:44); each run red only on the
+    file's own count under `-t` (registered). A first series of ten was not counted: its filter also ran the
+    install-mode case of the same name.
+  - Not counted as a pass; not holding item 13 back (Leo). The cause not found. Local:
+    `docs/plans/item13-2026-11-29/raw/nearby-fadeRebuild.json`, `nearby-fadeRebuild-fail.png`, `fade10b/`,
+    `overnight-2026-12-01-task1.md`.
 - **The phone's model card, 18-20px taller than before the main title.** *(Leo,
   2026-11-09: 「手机 390 下那两个状态卡高 18–20 像素、06 Dishwasher 上移、没被盖住：这次先上线，
   另登记一条，以后要修再单独做。」; registered, no plan, in no order.)* E on one wall at

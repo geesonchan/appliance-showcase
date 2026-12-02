@@ -793,6 +793,10 @@ work this way.
     the same to the pixel and the labels in the same places with the same text
     (Leo, 2026-11-22: 「我接受，这一轮不算失败」; decisions.md, 12e-2, "Found in
     12e-2's round").
+  - since item 13, the one canvas pixel at (810, 412) of D's one-wall install
+    view, one level, in either build's own runs (Leo, 2026-12-01: 「(810, 412)
+    那个像素登记成已知的第三种抖动。」; decisions.md, 12e-2, "Found in 12e-2's
+    round", "the third known jitter").
 - **The default rooms at the default heights** (`def54Shots.mjs`, kept in the
   rounds' scratch folders): the U's and one wall's five packages, each build
   twice, compared with a plain image diff (`pixelCompare.mjs` needs the 45

@@ -232,6 +232,23 @@ interface AppState {
 
 let toastId = 0;
 
+/**
+ * The nine layout choices the Layout tab offers as buttons. Item 13 (Leo, 2026-11-30): one already chosen,
+ * tapped again, builds nothing — and only these: 「setLayout 只挡 9 个布局选项，不挡滑杆的数。」 The sliders'
+ * figures are checked this round, not mended (「滑杆拖回原来的数，这一轮只查不修」).
+ */
+const LAYOUT_CHOICES: readonly (keyof LayoutParams)[] = [
+  "sinkLeg",
+  "fridgeEnd",
+  "fridgeEndAbuts",
+  "cornerType",
+  "housingStyle",
+  "towerSide",
+  "coffeeLeg",
+  "hasIsland",
+  "islandOrientation",
+];
+
 export type Quality = "high" | "low";
 export {
   ACCENT_COLORS,
@@ -450,6 +467,9 @@ export const useAppStore = create<AppState>((set, get) => ({
   // parameters, so which appliance is in which opening survives a rebuild
   // without being carried across.
   setLayout: (patch) => {
+    // Item 13: a layout choice already chosen, tapped again, changes nothing (`LAYOUT_CHOICES`).
+    const keys = Object.keys(patch) as (keyof LayoutParams)[];
+    if (keys.length > 0 && keys.every((key) => LAYOUT_CHOICES.includes(key) && patch[key] === get().layoutParams[key])) return;
     const before = snapshot(get());
     const built = get().layoutIssues.length === 0;
     const asked = { ...before.layoutParams, ...patch };
@@ -528,6 +548,11 @@ export const useAppStore = create<AppState>((set, get) => ({
   // the fly-in happens in the half of the screen the sheet does not cover.
   selectSlot: (selectedSlot) => set({ selectedSlot }),
   selectAppliance: (slot, applianceId) => {
+    // Item 13 (Leo, 2026-11-30): the model already chosen, chosen again, changes nothing — in every opening
+    // (「选机型的挡管所有开口，前提是证明别的开口行为不变」; the others were already unchanged, sameChoice13.test.ts).
+    // The hood was the one that built the room again; and the camera still stands where a swap put it, so
+    // closing the card then takes it to the reset view (「再点一次已选中的不算重建；之后关卡片，镜头回重置视角」).
+    if (get().selection[slot] === applianceId) return;
     if (slot === "slot-range") {
       // A rangetop stands on a base cabinet and a range on the floor (round
       // 83): changing one for the other changes what the run orders under it,
@@ -625,6 +650,9 @@ export const useAppStore = create<AppState>((set, get) => ({
   setPackageId: (packageId) => {
     const entry = PACKAGE_BY_ID[packageId];
     if (!entry?.available) return;
+    // Item 13 (Leo, 2026-11-30): the package already chosen, tapped again, changes nothing — the card stays
+    // open and a switch's toast keeps its Undo (「再点一次已选中的套餐，完全不动，卡片也不关。」「再点一次已选中的套餐，退回的提示留着。」).
+    if (packageId === get().packageId) return;
 
     const before = snapshot(get());
     const built = get().layoutIssues.length === 0;
