@@ -11448,6 +11448,8 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
 - **The full suite takes 1 h 45 to 1 h 56; a run is planned as 2 hours.** *(Leo, 2026-11-20: 「全套测试可以按 2 小时排，
   写出最近三次全套测试的实际用时和各是哪一轮，作为这个数的出处。」; written 2026-11-22, Leo, 2026-11-22: 「计划第 14 节的文档更正现在做完」.)* The last three, each
   green with no sleep or standby in the system log (each round's own entry):
+  - **138 min 39 s**: item 13 (`8432ceb`), 2026-12-01 12:23:02-14:41:41, 211 files (vitest's own duration 8,284 s).
+    *(Added 2026-12-01, the sixth; past the 2 h 15 a run was planned as.)*
   - **129 min 18 s**: item 12e-3 (`e600893`), 2026-11-25 12:44:22-14:53:40, 209 files (vitest's own duration 7,739 s).
     *(Added 2026-11-28, the fifth; the five are 1 h 45 to 2 h 09, inside the 2 h 15 a run is planned as.)*
   - **120 min 46 s**: item 12e-2 (`5ead543`), 2026-11-22 14:29:24-16:30:10, 206 files (vitest's own duration
@@ -11464,6 +11466,9 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
   waits for his word.*
   *Note, with item 12e-3 (Leo, 2026-11-23: 「HANDOFF 第 6 节两处改 2 h 15，全部放进 12e-3 那一轮的文档改动里，随 12e-3 一起提交」): HANDOFF section
   6 now says "Plan it as 2 h 15"; "still says 'Plan it as 2 hours'" above is kept as it was.*
+  *Note, 2026-12-01 (Leo, 2026-12-01: 「以后按 2 小时 30 分排。」): item 13's run, 138 min 39 s, went past the 2 h 15 a
+  run was planned as; with it there are six, 1 h 45 to 2 h 19, and **from now on a run is planned as 2 h 30**.
+  "2 h 15" above is kept as it was. HANDOFF section 6 says 2 h 30 from this commit, in its two places.*
 - **The full suite takes 75 to 86 minutes; a run is planned as 90.**
   *(Leo, 2026-11-06: 「两次都写……各注明是哪一次」，「以后排时间按 90 分钟算」; 2026-11-07: 「加上这次
   的 75 分钟（4,525 秒），标题改成 75 到 86 分钟，仍按 90 分钟排」.)*
@@ -12198,7 +12203,8 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     12b `4f4351b`; 12c and 12d `5d25826`; 12d-2 and 12e `3b2780a` (live 2026-11-19, main chunk `index-Dg86V8ob.js`);
     the handoff after them, docs only, `769657a` (live 2026-11-19, main chunk `index-D1M0qFzm.js`; 12e, "Shipped");
     12e-2 `5ead543` (live 2026-11-22, main chunk `index-CQMwut6v.js`; 12e-2, "Shipped");
-    12e-3 `e600893` (live 2026-11-25, main chunk `index-CZR_yaR4.js`; 12e-3, "Shipped").
+    12e-3 `e600893` (live 2026-11-25, main chunk `index-CZR_yaR4.js`; 12e-3, "Shipped");
+    13 `8432ceb` (live 2026-12-01, main chunk `index-CgwJkUYK.js`; item 13, "Shipped").
   - 12e-2, the camera off centre after a model swap — live, `5ead543` (2026-11-22; built to its formal plan,
     `docs/plans/item12e2-2026-11-19/item12e2-formal-plan.md`; 12e-2, "Shipped"). *(Until 2026-11-22: "next; waits for CC's read-only
     plan (reproduction, cause, which version brought it, cameraKeep's gaps, before and after shots, a prototype
@@ -12218,6 +12224,10 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     round's first step checks them and writes them under 12e-3's "Shipped"** (Leo, 2026-11-28: 「写一条待办：这一次上线记录提交自己的部署和 20
     个文件对比，由下一轮开工第一步核对后补记。」).
     *Done 2026-11-30: see 12e-3's "Shipped".*
+  - The release commit after item 13 (docs only: item 13's "Shipped", this list, the full suite's time and plan) — its
+    own deploy and its twenty files against the live site are not written down, since a commit cannot hold its own
+    release; **the next round's first step checks them and writes them under item 13's "Shipped"** (Leo, 2026-12-01:
+    「这次上线记录提交自己的部署核对，照前两次写一条待办，留给下一轮开工第一步。」).
   - 12f, every figure for a circuit on the page — **its turn now**, 12e-3 being live. CC's read-only plan is written, a
     first draft of 2026-11-24, kept local and not in the repository
     (`docs/plans/item12f-2026-11-20/raw/plan-2026-11-24/item12f-plan-draft1b.md`, corrected the same day; the version
@@ -12231,7 +12241,15 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     *Note, 2026-11-30: item 13 goes first; 12f waits until Leo has answered (Leo, 2026-11-30: 「第 13 项先做，12f 等我答完再做。」).
     Since 2026-11-29 its questions carry the page's own examples, a prototype of 甲, 乙 and 丙 is local (not in the
     repository), and the twenty currents are an answer sheet; still nothing in it decided.*
-  - 13, tapping what is already chosen rebuilds the room — not started; waits for its turn (a plan first).
+    *Note, 2026-12-01: item 13 being live, its turn now. It waits for Leo's answers: to F1 to F11 of the first draft;
+    to the twenty opening currents, one by one; to which of 丙's three heads (Leo, 2026-11-30: 「丙的三种开头我和 12f
+    别的问题一起答，现在不动。」); and to what stands for the manuals MD24BS and MFGS4030RS have none of on their makers'
+    pages (Leo, 2026-12-01: 「MD24BS、MFGS4030RS 的说明书和 12f 别的问题一起答，现在不动。」). The makers' own files for
+    the nine machines with no manual here are listed, nothing downloaded (local:
+    `docs/plans/item12f-2026-11-20/raw/manuals-2026-12-01/task2-manuals.md`). Nothing in it decided.*
+  - 13, tapping what is already chosen rebuilds the room — live, `8432ceb` (2026-12-01, main chunk `index-CgwJkUYK.js`;
+    built to its formal plan, `docs/plans/item13-2026-11-29/item13-formal-plan.md`; item 13, "Shipped"). *(Until
+    2026-12-01: "not started; waits for its turn (a plan first).")*
     *Note, 2026-11-30: its turn now, before 12f (Leo, 2026-11-30: 「第 13 项先做，12f 等我答完再做。」); its plan answered by
     Leo the same day (item 13, below).*
     *Note, 2026-12-01: built to its formal plan (`docs/plans/item13-2026-11-29/item13-formal-plan.md`) in
@@ -13881,6 +13899,27 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
         5 「分享链接用现有三条测试证明不变就够。」 6 「再点一次已选中的套餐，退回的提示留着。」
       - **Leo's three confirmations, 2026-11-30** (his second message that day, to the formal plan), word for word:
         「setLayout 只挡 9 个布局选项，不挡滑杆的数。」 「选机型的挡管所有开口，前提是证明别的开口行为不变。」 「D1 第三条不另加注明。」
+      - **Shipped: `8432ceb`** (2026-12-01; Leo, 2026-12-01: 「预览可以。」, after the local preview `index-CblLwoPy.js`,
+        and 「可以提交。」). The full suite 12:23:02-14:41:41, exit 0: 211 files, 5,272 passed, 0 failed; vitest's own
+        duration 8,284 s, two hours and eighteen minutes, past the 2 h 15 a run was planned as; no event 42, 506, 507,
+        107, 187, 1, 41 or 6008 in the system log from 12:23. It ran on the 420 files under `src/`, `tests/`, `scripts/`
+        and `data/`, each the same by checksum at its start (12:04:59), at its end (14:41:57) and before the commit
+        (17:22:07); the documents in the commit last changed 12:03:22, before its start. Committed by path, 17:22:15
+        (14 files; the pictures 8 files, 450,838 bytes; `raw/` kept local). Then a fresh worktree of the commit, with
+        its own `npm ci`: `npm ci` 17:22:25-17:22:33, `npm run test:unit` 17:22:33-17:23:16 (157 files, 4,779 passed),
+        `npm run build` 17:23:16-17:23:30, each exit 0. Pushed 17:23:35-17:23:39, exit 0 (`8b5c5fd..8432ceb`). Pages
+        run 46786846182: build 17:23:46-17:25:13 and deploy 17:25:19-17:25:28 (local time, GitHub's record), each a
+        success. Built at `8432ceb` with the counter's address in a fresh worktree with its own `npm ci`
+        (17:25:51-17:26:15, exit 0): `index-CgwJkUYK.js`, 741,348 bytes. Compared with the twenty files fetched from the
+        live site (17:26:23-17:26:30): **twenty of twenty the same byte for byte**. Against `8b5c5fd`'s live files
+        (fetched 2026-11-30) only the main chunk and `index.html` differ; the other 18 are the same byte for byte. Seen
+        on the live site by Leo (Leo, 2026-12-01: 「线上可以。电脑和手机都点过：再点一次已选中的套餐卡片不关、退回提示还在，换型号后再点一次再关卡片镜头回重置。」). The logs and the comparison's output are
+        local, under `docs/plans/item13-2026-11-29/raw/` (`full-2026-12-01`, `release-13`, `steps.log`), not committed.
+        The pictures, in `docs/plans/item13-2026-11-29/small/` (8 files, 450,838 bytes; the originals kept local): the
+        plan's first section on `8b5c5fd` at 1440, each tap before and after — the render mode, the control
+        (`13-repro-0-mode-before.jpg`, `13-repro-0-mode-after.jpg`); package D again (`13-repro-1-package-before.jpg`,
+        `13-repro-1-package-after.jpg`); a layout choice again (`13-repro-2-layout-before.jpg`,
+        `13-repro-2-layout-after.jpg`); the hood again (`13-repro-3-hood-before.jpg`, `13-repro-3-hood-after.jpg`).
   13-2. **A wall slider held at the shortest length that fits builds the room again on every move** *(registered
       2026-11-30, found by item 13's slider check; Leo, 2026-11-30: 「滑杆拖回原来的数，这一轮只查不修；有同样的毛病就另登记。」)*.
       Dragging the back wall's thumb on past the shortest length the room fits at, or pressing the left arrow at the

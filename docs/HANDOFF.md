@@ -803,15 +803,15 @@ work this way.
   states' text records).
 - **Real input for every swap a round touches**: the mouse on a desktop and a
   finger on a phone, each once, the page's errors read.
-- **The full suite** (`npm test`; how long it takes, and the 2 h 15 a run is
+- **The full suite** (`npm test`; how long it takes, and the 2 h 30 a run is
   planned as, are in decisions.md, Open items, "The full suite takes 1 h 45 to
-  1 h 56" and the note beside it of 2026-11-22):
+  1 h 56" and the notes beside it of 2026-11-22 and 2026-12-01):
   - **Before it**, read the power plan: turning the screen off, sleep and
     hibernate all "never" (`powercfg /query`).
   - **Tell Leo before it starts**, and keep the session's turn open until it
     ends.
-  - **Plan it as 2 h 15** (Leo, 2026-11-22: 「以后按 2 小时 15 分排」; the last four runs,
-    1 h 45 to 2 h 01: decisions.md, the entry above). Before it: stop the preview
+  - **Plan it as 2 h 30** (Leo, 2026-12-01: 「以后按 2 小时 30 分排。」; the last six runs,
+    1 h 45 to 2 h 19: decisions.md, the entry above). Before it: stop the preview
     and every demonstration server, check no
     `node.exe` or `esbuild.exe` is left, list the programs open, and **give
     Leo the time it should end**.
