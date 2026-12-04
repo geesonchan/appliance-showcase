@@ -11448,6 +11448,8 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
 - **The full suite takes 1 h 45 to 1 h 56; a run is planned as 2 hours.** *(Leo, 2026-11-20: 「全套测试可以按 2 小时排，
   写出最近三次全套测试的实际用时和各是哪一轮，作为这个数的出处。」; written 2026-11-22, Leo, 2026-11-22: 「计划第 14 节的文档更正现在做完」.)* The last three, each
   green with no sleep or standby in the system log (each round's own entry):
+  - **137 min 26 s**: item 12f (`bec24d3`), 2026-12-03 15:07:28-17:24:54, 215 files (vitest's own duration 8,220 s).
+    *(Added 2026-12-04, the seventh; inside the 2 h 30 a run is planned as. The seven are 1 h 45 to 2 h 19.)*
   - **138 min 39 s**: item 13 (`8432ceb`), 2026-12-01 12:23:02-14:41:41, 211 files (vitest's own duration 8,284 s).
     *(Added 2026-12-01, the sixth; past the 2 h 15 a run was planned as.)*
   - **129 min 18 s**: item 12e-3 (`e600893`), 2026-11-25 12:44:22-14:53:40, 209 files (vitest's own duration 7,739 s).
@@ -12204,7 +12206,8 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     the handoff after them, docs only, `769657a` (live 2026-11-19, main chunk `index-D1M0qFzm.js`; 12e, "Shipped");
     12e-2 `5ead543` (live 2026-11-22, main chunk `index-CQMwut6v.js`; 12e-2, "Shipped");
     12e-3 `e600893` (live 2026-11-25, main chunk `index-CZR_yaR4.js`; 12e-3, "Shipped");
-    13 `8432ceb` (live 2026-12-01, main chunk `index-CgwJkUYK.js`; item 13, "Shipped").
+    13 `8432ceb` (live 2026-12-01, main chunk `index-CgwJkUYK.js`; item 13, "Shipped");
+    12f `bec24d3` (live 2026-12-03, main chunk `index-D2LUO2kv.js`; 12f, "Shipped").
   - 12e-2, the camera off centre after a model swap — live, `5ead543` (2026-11-22; built to its formal plan,
     `docs/plans/item12e2-2026-11-19/item12e2-formal-plan.md`; 12e-2, "Shipped"). *(Until 2026-11-22: "next; waits for CC's read-only
     plan (reproduction, cause, which version brought it, cameraKeep's gaps, before and after shots, a prototype
@@ -12229,7 +12232,13 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     release; **the next round's first step checks them and writes them under item 13's "Shipped"** (Leo, 2026-12-01:
     「这次上线记录提交自己的部署核对，照前两次写一条待办，留给下一轮开工第一步。」).
     *Done 2026-12-01: see item 13's "Shipped".*
-  - 12f, every figure for a circuit on the page — **its turn now**, 12e-3 being live. CC's read-only plan is written, a
+  - The release commit after 12f (docs only: 12f's "Shipped", this list, the full suite's time) — its own deploy and its
+    twenty files against the live site are not written down, since a commit cannot hold its own release; **the next
+    round's first step checks them and writes them under 12f's "Shipped"** (Leo, 2026-12-03: 「这次上线记录提交自己的部署核对，
+    照前几次写一条待办，留给下一轮开工第一步。」).
+  - 12f, every figure for a circuit on the page — live, `bec24d3` (2026-12-03, main chunk `index-D2LUO2kv.js`; built to
+    its formal plan, `docs/plans/item12f-2026-11-20/item12f-formal-plan.md`; 12f, "Shipped"). *(Until 2026-12-03: "its
+    turn now, 12e-3 being live.")* CC's read-only plan is written, a
     first draft of 2026-11-24, kept local and not in the repository
     (`docs/plans/item12f-2026-11-20/raw/plan-2026-11-24/item12f-plan-draft1b.md`, corrected the same day; the version
     before the correction beside it, `item12f-plan-draft1.md`); it waits for Leo's answers to its questions F1 to F11
@@ -12269,6 +12278,11 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     13-2, below) — **its own round, after 12f is live** (Leo, 2026-12-03: 「链接提示出错这件事单独一轮修，排在 12f 上线之后。」); on the live
     site since before 12f and item 13. A trial fix and the first draft of its plan are local
     (`docs/plans/item12f-2026-11-20/raw/linknotice-2026-12-03/`); Leo's four answers to the draft are under its entry.
+    *Note, 2026-12-04: 12f being live, its turn now. It waits for its formal plan: the first draft of 2026-12-03 (local,
+    `docs/plans/item12f-2026-11-20/raw/linknotice-2026-12-03/linknotice-plan-draft1.md`) written again on `bec24d3`, its
+    line numbers checked there, with Leo's four answers taken in (the fence's mark cleared on Close, with a test to
+    guard it, is not in the trial fix); then Leo's confirmation before anything is built in the main folder. Nothing in
+    it decided beyond his answers under its entry.*
   - 12a-2, the U's right leg without an under-cabinet light — a first draft of its plan (2026-11-16); waits for its
     turn and Leo's answers.
   - 14, point 9 (the hood over a professional range) — on hold; waits for Leo's rule. Point 7 decided (2026-11-13),
@@ -14077,6 +14091,32 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
         install canvas, both known jitters: shot again three times on both builds, (144, 225) came and went on each,
         (810, 412) 0 in all three pairs (`pixels/roomsV.out`, `reshoot.out`). Main chunk
         `index-CWdd_Z0T.js`.
+      - **Shipped: `bec24d3`** (2026-12-03; Leo, 2026-12-02: 「预览可以。」, the list only, and 2026-12-03: 「预览可以，这次几处都看过了。」,
+        after the local preview `index-CWdd_Z0T.js`, and 「可以提交。」). The full suite 15:07:28-17:24:54, exit 0: 215 files,
+        5,575 passed, 0 failed; vitest's own duration 8,220 s, two hours and seventeen minutes, inside the 2 h 30 a run is
+        planned as; no event 42, 506, 507, 107, 187, 1, 41 or 6008 in the system log from 11:50. It ran on the 425 files
+        under `src/`, `tests/`, `scripts/` and `data/`, each the same by checksum before it (11:51:03), at its end
+        (17:25:01) and before the commit (23:05:24); the documents in the commit last changed 11:49:10, before its start.
+        It began 3 h 16 min after those checks: the app's request to keep the computer awake waited for Leo's approval
+        from 11:51:09 to 15:07:11 (local: `release-12f/gap-11-51-15-07.txt`). Committed by path, 23:05:35 (30 files; the pictures
+        11 files, 1,443,070 bytes; `raw/` kept local). Then a fresh worktree of the commit, with its own `npm ci`: `npm ci`
+        23:05:45-23:05:53, `npm run test:unit` 23:05:53-23:06:47 (160 files, 5,073 passed), `npm run build`
+        23:06:47-23:07:05, each exit 0. Pushed 23:07:11-23:07:15, exit 0 (`05be262..bec24d3`). Pages run 47286657453:
+        build 23:07:21-23:08:41 and deploy 23:08:46-23:09:01 (local time, GitHub's record), each a success. Built at
+        `bec24d3` with the counter's address in a fresh worktree with its own `npm ci` (23:09:29-23:09:44, exit 0):
+        `index-D2LUO2kv.js`, 746,459 bytes. Compared with the twenty files fetched from the live site (23:09:52-23:09:58):
+        **twenty of twenty the same byte for byte**. Against `05be262`'s live files (fetched 2026-12-01 22:58:50) only the
+        main chunk and `index.html` differ; the other 18 are the same byte for byte. Seen on the live site by Leo (Leo,
+        2026-12-04: 「线上可以。电脑和手机都点过：D 的清单里回路和断路器那一条、蒸烤箱规格卡的两行、换 MEM301WS 的扩容提示、A 的油烟机和洗碗机规格卡。」). The logs and the comparison's output are local, under
+        `docs/plans/item12f-2026-11-20/raw/` (`docs-2026-12-03/` with `steps.log` and the full suite's `full.log`,
+        `full.json`; `release-12f/` with the CI's logs, `push.log`, `run-jobs.txt` and `cmp-live.txt`), not committed.
+        The pictures, in `docs/plans/item12f-2026-11-20/small/` (11 files, 1,443,070 bytes; the originals kept local): the
+        prototype of 2026-11-29 (`12f-proto-list-zh-1440.jpg`, `12f-proto-spec-zh-1440.jpg`,
+        `12f-proto-quote-zh-1440-L.jpg`, `12f-proto-bing-heads-zh-390.jpg`); the built preview of 2026-12-02, D's L: the
+        list's oven group, the oven's spec card and its quote row (`12f-built-1-D-L-list-oven.jpg`,
+        `12f-built-2-D-L-oven-spec.jpg`, `12f-built-3-D-L-quote-oven.jpg`), MEM301WS's uprate line
+        (`12f-built-4-D-L-MEM301WS-list.jpg`), A's hood and dishwasher spec cards (`12f-built-5-A-L-hood-spec.jpg`,
+        `12f-built-6-A-L-dishwasher-spec.jpg`) and the list on a phone at 390 (`12f-built-7-phone390-D-L-list.jpg`).
   13. **13**: tapping the package, layout or hood already chosen rebuilds the whole room;
       - **Leo's answers, 2026-11-30** (to the first draft of its plan, 2026-11-29), word for word:
         1 「再点一次已选中的套餐，完全不动，卡片也不关。」 2 「换过型号、镜头还停在那个位置时，再点一次已选中的不算重建；之后关卡片，
@@ -14172,6 +14212,11 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
         own cases and green when put back (`breaks.txt`). The first draft of its plan, `linknotice-plan-draft1.md`.
         All local, under `docs/plans/item12f-2026-11-20/raw/linknotice-2026-12-03/` (`steps.log`, `fix.diff`, copies of
         the new files). Registered; nothing on the page changed.
+        *Note, 2026-12-04: "the three runs before it the test's own mistakes" above is short of the record: before
+        `unit-red-old5.json` there were four runs. The first (`unit-red-old.json`) was red only because
+        `src/ui/shareNoticeText.ts` did not exist yet; the three after it (`unit-red-old2.json`, `unit-red-old3.json`,
+        `unit-red-old4.json`) were the test's own mistakes, each written in `steps.log`. The words above are kept as they
+        are (Leo, 2026-12-03: 「原文不改，旁边加注明，写清 old5 之前是四次，第一次红是因为 shareNoticeText.ts 还没有，后三次是测试自己写错。」).*
   12a-2. **A U's right leg has no under-cabinet light: at night its strip is much darker than the back
       wall's** *(registered 2026-11-15; named 12a-2 so that 12b keeps its name)*. Leo's words: 「U 型右段
       没有柜下灯条，夜晚那一条墙比后墙暗很多。」 His order: 「只登记，不动手……顺序排在 12a 之后、12b 之前，写进顺序那一处。
