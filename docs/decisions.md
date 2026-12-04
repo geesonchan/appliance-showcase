@@ -11448,6 +11448,8 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
 - **The full suite takes 1 h 45 to 1 h 56; a run is planned as 2 hours.** *(Leo, 2026-11-20: 「全套测试可以按 2 小时排，
   写出最近三次全套测试的实际用时和各是哪一轮，作为这个数的出处。」; written 2026-11-22, Leo, 2026-11-22: 「计划第 14 节的文档更正现在做完」.)* The last three, each
   green with no sleep or standby in the system log (each round's own entry):
+  - **141 min 25 s**: the link notice (`7f013b0`), 2026-12-04 10:40:59-13:02:24, 217 files (vitest's own duration
+    8,463 s). *(Added 2026-12-04, the eighth; inside the 2 h 30 a run is planned as. The eight are 1 h 45 to 2 h 21.)*
   - **137 min 26 s**: item 12f (`bec24d3`), 2026-12-03 15:07:28-17:24:54, 215 files (vitest's own duration 8,220 s).
     *(Added 2026-12-04, the seventh; inside the 2 h 30 a run is planned as. The seven are 1 h 45 to 2 h 19.)*
   - **138 min 39 s**: item 13 (`8432ceb`), 2026-12-01 12:23:02-14:41:41, 211 files (vitest's own duration 8,284 s).
@@ -12207,7 +12209,8 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     12e-2 `5ead543` (live 2026-11-22, main chunk `index-CQMwut6v.js`; 12e-2, "Shipped");
     12e-3 `e600893` (live 2026-11-25, main chunk `index-CZR_yaR4.js`; 12e-3, "Shipped");
     13 `8432ceb` (live 2026-12-01, main chunk `index-CgwJkUYK.js`; item 13, "Shipped");
-    12f `bec24d3` (live 2026-12-03, main chunk `index-D2LUO2kv.js`; 12f, "Shipped").
+    12f `bec24d3` (live 2026-12-03, main chunk `index-D2LUO2kv.js`; 12f, "Shipped");
+    the link notice `7f013b0` (live 2026-12-04, main chunk `index-D-p2tcPI.js`; the link notice, "Shipped").
   - 12e-2, the camera off centre after a model swap — live, `5ead543` (2026-11-22; built to its formal plan,
     `docs/plans/item12e2-2026-11-19/item12e2-formal-plan.md`; 12e-2, "Shipped"). *(Until 2026-11-22: "next; waits for CC's read-only
     plan (reproduction, cause, which version brought it, cameraKeep's gaps, before and after shots, a prototype
@@ -12237,6 +12240,10 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     round's first step checks them and writes them under 12f's "Shipped"** (Leo, 2026-12-03: 「这次上线记录提交自己的部署核对，
     照前几次写一条待办，留给下一轮开工第一步。」).
     *Done 2026-12-04: see 12f's "Shipped".*
+  - The release commit after the link notice (docs only: the link notice's "Shipped", this list, the full suite's
+    time) — its own deploy and its twenty files against the live site are not written down, since a commit cannot hold
+    its own release; **the next round's first step checks them and writes them under the link notice's "Shipped"**
+    (Leo, 2026-12-04: 「这次上线记录提交自己的部署核对，照前几次写一条待办，留给下一轮开工第一步。」).
   - 12f, every figure for a circuit on the page — live, `bec24d3` (2026-12-03, main chunk `index-D2LUO2kv.js`; built to
     its formal plan, `docs/plans/item12f-2026-11-20/item12f-formal-plan.md`; 12f, "Shipped"). *(Until 2026-12-03: "its
     turn now, 12e-3 being live.")* CC's read-only plan is written, a
@@ -12276,8 +12283,10 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     (local: `docs/plans/item13-2026-11-29/raw/steps.log`; Leo, 2026-12-01: 「预览可以。」); the full suite, the commit
     and its release to come. The sliders' own rebuild is 13-2, below.*
   - The link notice's fallback that cannot be closed after a package switch (registered 2026-12-03; its entry after
-    13-2, below) — **its own round, after 12f is live** (Leo, 2026-12-03: 「链接提示出错这件事单独一轮修，排在 12f 上线之后。」); on the live
-    site since before 12f and item 13. A trial fix and the first draft of its plan are local
+    13-2, below) — live, `7f013b0` (2026-12-04, main chunk `index-D-p2tcPI.js`; built to its formal plan,
+    `docs/plans/linknotice-2026-12-04/linknotice-formal-plan.md`; the link notice, "Shipped"). *(Until 2026-12-04: "**its
+    own round, after 12f is live** (Leo, 2026-12-03: 「链接提示出错这件事单独一轮修，排在 12f 上线之后。」); on the live site
+    since before 12f and item 13.")* A trial fix and the first draft of its plan are local
     (`docs/plans/item12f-2026-11-20/raw/linknotice-2026-12-03/`); Leo's four answers to the draft are under its entry.
     *Note, 2026-12-04: 12f being live, its turn now. It waits for its formal plan: the first draft of 2026-12-03 (local,
     `docs/plans/item12f-2026-11-20/raw/linknotice-2026-12-03/linknotice-plan-draft1.md`) written again on `bec24d3`, its
@@ -12290,6 +12299,13 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     fallback; Close clearing the fence's mark. Seen by Leo in a local preview, main chunk `index-BpexfskU.js` (local:
     `docs/plans/item12f-2026-11-20/raw/linknotice-2026-12-04/steps.log`); the full suite, the commit and its release to
     come (its entry, below).*
+    *Note, 2026-12-04: live (Leo, 2026-12-04: 「线上可以。电脑和手机都试过：用不完整的链接打开，提示开着换到 A，不再出兜底提示，点 × 能关掉。」).
+    Next in this list as it stands, nothing in it placed by CC: the phone layout, after this round, where exactly
+    waiting for Leo to see a prototype (its line, below); and 12a-2, its pictures taken again on 2026-12-03, 01:07-01:27
+    (60: 45 rooms and 15 close-ups; local, `docs/plans/item12a2-2026-11-16/raw/proto-2026-12-03/`), waiting for Leo to
+    choose which of the three lights and to settle the figures still provisional (Leo, 2026-12-04: 「现在等我挑三种灯里的哪一种、
+    定那些暂定的数。」). Which of the two comes first is not decided. After them as written: 14's point 9 and 12's 3rd
+    point, waiting for Leo's rule; 15 last.*
   - The phone layout thought again, apart from the desktop's (registered 2026-12-04; its entry after the link notice's,
     below) — **after the link notice's round; where exactly waits for Leo to see a prototype** (Leo, 2026-12-04:
     「新登记一项，排在这一轮之后，具体位置等我看了原型再定」).
@@ -14303,6 +14319,24 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
         tests, the pixels and the dumps above were not run again (Leo, 2026-12-04: 「文件和构建都和副本一样的话，先红、
         故意改坏、浏览器测试、像素、dump 不用重跑，引用副本里的结果，写明是在逐字节相同的文件上跑的。」). The full suite, the
         commit and its release to come.
+      - **Shipped: `7f013b0`** (2026-12-04; Leo, 2026-12-04: 「预览可以。」, after the local preview `index-BpexfskU.js`, served
+        from the copy, the main folder's build the same 20 files, and 「可以提交。」). The full suite 10:40:59-13:02:24, exit 0:
+        217 files, 5,706 passed, 0 failed; vitest's own duration 8,463 s, two hours and twenty-one minutes, inside the 2 h 30
+        a run is planned as; no event 42, 506, 507, 107, 187, 1, 41 or 6008 in the system log from 10:39. It ran on the 428
+        files under `src/`, `tests/`, `scripts/` and `data/`, each the same by checksum before it (10:40:56), at its end
+        (13:02:39) and before the commit (13:24:54); the documents in the commit last changed 10:39:33, before its start.
+        Committed by path, 13:25:01-13:25:02 (9 files; no pictures; `raw/` kept local). Then a fresh worktree of the
+        commit, with its own `npm ci`: `npm ci` 13:25:13-13:25:22, `npm run test:unit` 13:25:23-13:26:13 (161 files, 5,198
+        passed), `npm run build` 13:26:13-13:26:33, each exit 0. Pushed 13:26:41-13:26:44, exit 0 (`7839bfa..7f013b0`).
+        Pages run 47428685670: build 13:26:50-13:28:26 and deploy 13:28:31-13:28:42 (local time, GitHub's record), each a
+        success. Built at `7f013b0` with the counter's address in a fresh worktree with its own `npm ci`
+        (13:29:46-13:30:17, exit 0): `index-D-p2tcPI.js`, 746,801 bytes. Compared with the twenty files fetched from the
+        live site (13:30:30-13:30:38): **twenty of twenty the same byte for byte**. Against `7839bfa`'s live files (fetched
+        2026-12-04 00:58:28) only the main chunk and `index.html` differ; the other 18 are the same byte for byte. Seen on
+        the live site by Leo (Leo, 2026-12-04: 「线上可以。电脑和手机都试过：用不完整的链接打开，提示开着换到 A，不再出兜底提示，点 × 能关掉。」). The logs and the comparison's output are local, under
+        `docs/plans/item12f-2026-11-20/raw/linknotice-main-2026-12-04/` (`steps.log`; `full/` with the full suite's
+        `full.log` and `full.json`; `release/` with the CI's logs, `push.log`, `run-jobs.txt` and `cmp-live.txt`), not
+        committed.
   The phone layout (no number given). **On a phone the layout is to be thought again, apart from the desktop's**
       *(registered 2026-12-04; found by Leo on 2026-12-04, looking at the live site in Chrome on an iPhone)*. Leo's
       words: 「手机版的布局要重新想，借鉴手机 App 和游戏的做法，和电脑版不一样；面板打开时厨房要看得见，点了选项要马上看到效果。」
