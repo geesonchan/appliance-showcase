@@ -41,9 +41,14 @@ const watch = (onChange: () => void) => {
   };
 };
 
+/** Whether a part stands failed now, its message showing. */
+export function partFailedNow(part: Part): boolean {
+  return failedNow.has(part);
+}
+
 /** Whether a part stands failed, its message showing. */
 export function usePartFailed(part: Part): boolean {
-  return useSyncExternalStore(watch, () => failedNow.has(part));
+  return useSyncExternalStore(watch, () => partFailedNow(part));
 }
 
 interface FenceProps {
@@ -52,12 +57,12 @@ interface FenceProps {
   retryOn: string;
   /** Where the message stands, sized as the part was. */
   className?: string;
-  /** The quote page's way out: its own Close, which its failure took with it. */
+  /** The part's way out (the quote page's, the link notice's): its own Close, which its failure took with it. */
   onClose?: () => void;
   children: ReactNode;
 }
 
-class Fence extends Component<FenceProps, { failed: boolean; attempt: number }> {
+export class Fence extends Component<FenceProps, { failed: boolean; attempt: number }> {
   state = { failed: false, attempt: 0 };
   /**
    * What `retryOn` was when the part failed. A change after that retries it;
@@ -91,13 +96,28 @@ class Fence extends Component<FenceProps, { failed: boolean; attempt: number }> 
     this.setState((s) => ({ failed: false, attempt: s.attempt + 1 }));
   };
 
+  /**
+   * The message's Close: the part no longer stands failed once its message is
+   * closed. The link notice's fence goes with the notice, and its mark stayed
+   * set after it (Leo, 2026-12-03: 「关闭以后把出错的标记一起清掉，加测试守。」).
+   */
+  close = () => {
+    markFailed(this.props.part, false);
+    this.props.onClose?.();
+  };
+
   render() {
     if (this.state.failed) {
       // Noted as the message is first drawn, whether the part failed on its
       // first mount or later.
       if (this.failedOn === null) this.failedOn = this.props.retryOn;
       return (
-        <PartFailed part={this.props.part} className={this.props.className} onRetry={this.retry} onClose={this.props.onClose} />
+        <PartFailed
+          part={this.props.part}
+          className={this.props.className}
+          onRetry={this.retry}
+          onClose={this.props.onClose ? this.close : undefined}
+        />
       );
     }
     // A new key on a retry: the part is drawn again from nothing.

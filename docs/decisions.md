@@ -12236,6 +12236,7 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     twenty files against the live site are not written down, since a commit cannot hold its own release; **the next
     round's first step checks them and writes them under 12f's "Shipped"** (Leo, 2026-12-03: 「这次上线记录提交自己的部署核对，
     照前几次写一条待办，留给下一轮开工第一步。」).
+    *Done 2026-12-04: see 12f's "Shipped".*
   - 12f, every figure for a circuit on the page — live, `bec24d3` (2026-12-03, main chunk `index-D2LUO2kv.js`; built to
     its formal plan, `docs/plans/item12f-2026-11-20/item12f-formal-plan.md`; 12f, "Shipped"). *(Until 2026-12-03: "its
     turn now, 12e-3 being live.")* CC's read-only plan is written, a
@@ -12283,6 +12284,15 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     line numbers checked there, with Leo's four answers taken in (the fence's mark cleared on Close, with a test to
     guard it, is not in the trial fix); then Leo's confirmation before anything is built in the main folder. Nothing in
     it decided beyond his answers under its entry.*
+    *Note, 2026-12-04, later: its formal plan written and confirmed by Leo (Leo, 2026-12-04: 「预览可以。链接提示的正式计划我确认，
+    四个问题都照你写的定。」; `docs/plans/linknotice-2026-12-04/linknotice-formal-plan.md`), and built to it, first in a copy
+    and then in the main folder, not committed yet: each line's item named when the link opens; Close on the notice's
+    fallback; Close clearing the fence's mark. Seen by Leo in a local preview, main chunk `index-BpexfskU.js` (local:
+    `docs/plans/item12f-2026-11-20/raw/linknotice-2026-12-04/steps.log`); the full suite, the commit and its release to
+    come (its entry, below).*
+  - The phone layout thought again, apart from the desktop's (registered 2026-12-04; its entry after the link notice's,
+    below) — **after the link notice's round; where exactly waits for Leo to see a prototype** (Leo, 2026-12-04:
+    「新登记一项，排在这一轮之后，具体位置等我看了原型再定」).
   - 12a-2, the U's right leg without an under-cabinet light — a first draft of its plan (2026-11-16); waits for its
     turn and Leo's answers.
   - 14, point 9 (the hood over a professional range) — on hold; waits for Leo's rule. Point 7 decided (2026-11-13),
@@ -14117,6 +14127,19 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
         `12f-built-2-D-L-oven-spec.jpg`, `12f-built-3-D-L-quote-oven.jpg`), MEM301WS's uprate line
         (`12f-built-4-D-L-MEM301WS-list.jpg`), A's hood and dishwasher spec cards (`12f-built-5-A-L-hood-spec.jpg`,
         `12f-built-6-A-L-dishwasher-spec.jpg`) and the list on a phone at 390 (`12f-built-7-phone390-D-L-list.jpg`).
+      - **The release commit's own release: `7839bfa`** (docs only; checked as the next round's first step,
+        2026-12-04; Leo, 2026-12-03: 「这次上线记录提交自己的部署核对，照前几次写一条待办，留给下一轮开工第一步。」). Before the
+        push, CI's three commands in a fresh worktree of `7839bfa`, 2026-12-04: `npm ci` 00:34:20-00:34:26, `npm run
+        test:unit` 00:34:27-00:35:25 (160 files, 5,073 passed), `npm run build` 00:35:25-00:35:47, each exit 0; pushed
+        00:35:52-00:35:55 (`bec24d3..7839bfa`). Pages run 47298941136: build 00:36:02-00:37:29 and deploy
+        00:37:34-00:37:44 (local time, GitHub's record), each a success. Built at `7839bfa` with the counter's address
+        in a fresh worktree with its own `npm ci` (2026-12-04 00:58:00-00:58:21, exit 0): `index-CDGXb3HG.js`, 746,459
+        bytes. Compared with the twenty files fetched from the live site (00:58:21-00:58:28): **twenty of twenty the
+        same byte for byte**. Against `bec24d3`'s live files (fetched 2026-12-03 23:09:58) only the main chunk and
+        `index.html` differ; the other 18 are the same byte for byte. The output is local, under
+        `docs/plans/item12f-2026-11-20/raw/release-record-12f/` (`live-check-7839bfa/`, and beside it the CI's logs
+        `ci-npm_ci.log`, `ci-npm_run_test_unit.log`, `ci-npm_run_build.log` and `push.log`; the steps in `steps.log`),
+        not committed. Written with the link notice's round (Leo, 2026-12-04: 「7839bfa 的补记随这一轮的文档一起写，不单独提交。」).
   13. **13**: tapping the package, layout or hood already chosen rebuilds the whole room;
       - **Leo's answers, 2026-11-30** (to the first draft of its plan, 2026-11-29), word for word:
         1 「再点一次已选中的套餐，完全不动，卡片也不关。」 2 「换过型号、镜头还停在那个位置时，再点一次已选中的不算重建；之后关卡片，
@@ -14217,6 +14240,74 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
         `src/ui/shareNoticeText.ts` did not exist yet; the three after it (`unit-red-old2.json`, `unit-red-old3.json`,
         `unit-red-old4.json`) were the test's own mistakes, each written in `steps.log`. The words above are kept as they
         are (Leo, 2026-12-03: 「原文不改，旁边加注明，写清 old5 之前是四次，第一次红是因为 shareNoticeText.ts 还没有，后三次是测试自己写错。」).*
+      - **Leo's confirmation, 2026-12-04**, word for word: 「预览可以。链接提示的正式计划我确认，四个问题都照你写的定。」
+        His answers to the plan's four questions, as he gave them for this entry: 「PartFence.tsx 多导出 Fence 和
+        partFailedNow，可以。」 「配置单页点关闭也先清标记再关，可以。」 「关闭后清标记只靠单元测试守，够了。」 「全套测试仍按 2 小时
+        30 分排。」 Before them, the same night, his word to build it in a copy: 「第三件：链接提示这一轮，在副本里做全」.
+      - **Its formal plan, 2026-12-04** (`docs/plans/linknotice-2026-12-04/linknotice-formal-plan.md`), written again on
+        `7839bfa` from the first draft of 2026-12-03, its line numbers checked there (the four code files the same at
+        `05be262` and `7839bfa`), Leo's four answers taken in. The fix in three parts:
+        - each line's item named when the link opens, the link's room standing: `ToastMessage.noticeItems`
+          (`src/store/useAppStore.ts`), set by `openSharedLink` (`src/store/openLink.ts`); the notice's lines written
+          by the new `src/ui/shareNoticeText.ts`, moved out of `src/ui/SceneControls.tsx` as they were, reading
+          `noticeItems` first;
+        - the link notice's fence given `onClose={dismissToast}` (`SceneControls.tsx`), so its fallback has Close
+          (「关闭」/ Close, `quote.close`, no new sentence);
+        - the fence's Close clears the part's mark that it failed (`src/ui/PartFence.tsx`: `close`, and `Fence` and
+          `partFailedNow` exported for the unit test). The quote page's Close goes the same way; its fence stays
+          mounted and retried on closing, so its mark was cleared before too, and the page is as it was.
+        Not changed: D23 (the notice is not put away on a package switch), the link's reading, the notice's lines,
+        look and count, `shareLink.ts`, `machineLabel.ts`, `slots.ts`, `fault.ts`, `App.tsx`, the dictionaries and
+        `data/`. Tests: `src/store/linkNotice.test.ts` (125: 120 links, every package and shape, cut short or with one
+        opening's model left out, each switched to every other package and shape, both languages; the count of
+        notices read; D's cut link to A; two for the fence's Close) and `tests/linkNotice.test.ts` (6: D to A and E to
+        C at 1440 by the mouse and at 390 by a finger; a notice made to fail closed by its Close).
+      - **Built, 2026-12-04, not committed yet.** First in a copy of `7839bfa` (`r36/wt-ln`, this machine's scratch
+        folder), its proof local, under `docs/plans/item12f-2026-11-20/raw/linknotice-2026-12-04/`, each step's times
+        and exit code in `steps.log`:
+        - red first in another copy of `7839bfa` with the final tests (`r36/wt-red`): unit 42 of 125 red — 39 links
+          and D's cut link to A, all 372 failure lines the same `labelKey` throw, none a wrong word, and the two Close
+          cases, red there because `7839bfa`'s `PartFence.tsx` exports no `Fence` or `partFailedNow` (a red by
+          structure; the breaks below show them red by behaviour) (`unit-red-old.json`, `unit-red-old.txt`); browser
+          6 of 6 red on `7839bfa`'s own build `index-DKxvyecM.js` (`browser-red-old2.json`). A first browser run there
+          is not counted: its build failed, the final unit test and `shareNoticeText.ts` not typing on `7839bfa`
+          (`build-red-old.log`, `browser-red-old.out`); built again with those two held out and put back, each
+          checked by `cmp`;
+        - green: `linkNotice.test.ts` 125 of 125 (`unit-green.json`); the unit suite 161 files, 5,198 passed,
+          `handoff.test.ts` 3 of 3 (`unit-suite.json`); one browser file at a time on `index-BpexfskU.js`, linkNotice
+          6/6, partFence 19/19, shareLink 5/5, shareLinkCut 67/67, shareNotice 6/6, sameChoice13 18/18, power12f 9/9
+          (`green-counts.txt`, `green-*.json`);
+        - four breaks, each made alone and put back (`breaks.txt`, `breaks.sh`): the lines not named when the link
+          opens — unit 40 red, the same 40 as on `7839bfa`, browser the 4 switch cases; the fence without Close —
+          browser the 2 Close cases; Close leaving the mark — unit the one "closed, the link notice no longer stands
+          failed" case; the message's Close past the fence (the old wiring) — unit the one "closes through the
+          fence" case; put back, the three files the same by checksum (`breaks-sums-before.txt`,
+          `breaks-sums-after.txt`) and the build `index-BpexfskU.js` again;
+        - the build against `7839bfa`'s own: 18 of 20 files the same, the main chunk and `index.html` differing, as
+          planned (`build-files-diff.txt`);
+        - pixels, old and new twice each, alternated: the 45 states, canvas and screen 0 old against new in all 45
+          (`pixels/compare.log`); the 30 default rooms with every overlay hidden, canvas 0, the screen one pixel in
+          four, (144, 225) in three and D's one-wall install view at (846, 468), the canvas's (810, 412), the third
+          known jitter, there between the new build's own two shots too (`pixels/roomsV.out`,
+          `pixels/D-one-wall-install-px.txt`);
+        - the three dumps, L, one wall and U, byte for byte the same (`dumps-cmp.txt`);
+        - the copy's changes saved as `linknotice-final.diff` (7 files), checked by applying it to `7839bfa`'s files:
+          7 of 7 the same byte for byte (copies in `final/`). The copy's build was served at `http://localhost:4180/`
+          for Leo (Leo, 2026-12-04: 「预览可以。」).
+        Then into the main folder (local: `docs/plans/item12f-2026-11-20/raw/linknotice-main-2026-12-04/steps.log`):
+        `linknotice-final.diff` applied as it was, its 7 files the same as the copy's byte for byte, the 428 files
+        under `src/`, `tests/`, `scripts/` and `data/` the same as the copy's by checksum (`sums-main.txt`,
+        `sums-copy.txt`); the unit suite 161 files, 5,198 passed, `handoff.test.ts` 3 of 3 (`unit.json`); the build
+        `index-BpexfskU.js`, its 20 files the same as the copy's and, against `7839bfa`'s own, only the main chunk and
+        `index.html` differing (`build-files-diff.txt`). On those same files the red first, the breaks, the browser
+        tests, the pixels and the dumps above were not run again (Leo, 2026-12-04: 「文件和构建都和副本一样的话，先红、
+        故意改坏、浏览器测试、像素、dump 不用重跑，引用副本里的结果，写明是在逐字节相同的文件上跑的。」). The full suite, the
+        commit and its release to come.
+  The phone layout (no number given). **On a phone the layout is to be thought again, apart from the desktop's**
+      *(registered 2026-12-04; found by Leo on 2026-12-04, looking at the live site in Chrome on an iPhone)*. Leo's
+      words: 「手机版的布局要重新想，借鉴手机 App 和游戏的做法，和电脑版不一样；面板打开时厨房要看得见，点了选项要马上看到效果。」
+      Its place: after the link notice's round; where exactly, once Leo has seen a prototype (Leo, 2026-12-04:
+      「新登记一项，排在这一轮之后，具体位置等我看了原型再定」). Registered only; nothing changed.
   12a-2. **A U's right leg has no under-cabinet light: at night its strip is much darker than the back
       wall's** *(registered 2026-11-15; named 12a-2 so that 12b keeps its name)*. Leo's words: 「U 型右段
       没有柜下灯条，夜晚那一条墙比后墙暗很多。」 His order: 「只登记，不动手……顺序排在 12a 之后、12b 之前，写进顺序那一处。

@@ -69,6 +69,14 @@ export interface ToastMessage {
    * is closed, and offers no Undo: there was no room before it (D23).
    */
   notice?: NoticeLine[] | "unreadable";
+  /**
+   * What each of `notice`'s lines is about (`{item}`), one message key a
+   * line, named when the link opened, the link's room standing: a switch
+   * after it builds another room, whose openings may not have the link's
+   * (link notice, 2026-12-03: D's link up, package A tapped — D's coffee
+   * machine was looked for among A's openings and the notice failed).
+   */
+  noticeItems?: string[];
 }
 
 /**

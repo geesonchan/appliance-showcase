@@ -3,7 +3,8 @@ import { PartFence } from "./PartFence";
 import { FaultProbe } from "./fault";
 import { sayWith } from "../i18n";
 import { useT } from "../i18n/useT";
-import { LINK_FIELDS, noticeItemKey, type Say } from "../store/shareLink";
+import { type Say } from "../store/shareLink";
+import { noticeLineTexts } from "./shareNoticeText";
 import { useAppStore, type NoticeLine } from "../store/useAppStore";
 import type { RenderMode } from "../types";
 import { IconButton, Segmented } from "./primitives";
@@ -184,8 +185,11 @@ export function Toast() {
         part="link-notice"
         also={String(toast.id)}
         className="pointer-events-auto absolute bottom-28 left-1/2 z-20 -translate-x-1/2 rounded-2xl border border-line bg-surface"
+        // The notice's own × is inside what failed: the message closes it too
+        // (link notice, 2026-12-03; as the quote page's does).
+        onClose={dismissToast}
       >
-        <ShareNotice notice={toast.notice} say={say} onClose={dismissToast} />
+        <ShareNotice notice={toast.notice} items={toast.noticeItems} say={say} onClose={dismissToast} />
       </PartFence>
     );
   }
@@ -252,38 +256,20 @@ const NOTICE_LINES_SHOWN = 3;
 
 function ShareNotice({
   notice,
+  items,
   say,
   onClose,
 }: {
   notice: NoticeLine[] | "unreadable";
+  /** What each line is about, named when the link opened (`ToastMessage.noticeItems`). */
+  items?: string[];
   say: Say;
   onClose: () => void;
 }) {
   const t = useT();
   const [open, setOpen] = useState(false);
   const long = notice !== "unreadable" && notice.length > NOTICE_LINES_SHOWN;
-  const listed =
-    notice === "unreadable"
-      ? [say("share.notice.unreadable")]
-      : [
-          say("share.notice.except"),
-          ...notice.map((line) => {
-            const field = LINK_FIELDS.find((candidate) => candidate.name === line.field)!;
-            return say(`share.notice.${line.kind}`, {
-              item: say(noticeItemKey(line.field, line.to)),
-              // A setting the link could not use, or left out, has no value of
-              // its own to name, and its sentence names none (round 99c: a
-              // cut-short link threw here and emptied the page).
-              from:
-                line.kind === "catalogue"
-                  ? (line.from ?? "")
-                  : line.kind === "fit" && line.from !== undefined
-                    ? field.show(line.from, say)
-                    : "",
-              to: field.show(line.to, say),
-            });
-          }),
-        ];
+  const listed = noticeLineTexts({ notice, noticeItems: items }, say);
   const lines =
     long && !open ? [say("share.notice.incomplete", { count: (notice as NoticeLine[]).length })] : listed;
   const buttons = (

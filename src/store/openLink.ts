@@ -12,6 +12,7 @@ import {
   applianceByModel,
   applianceInLink,
   modelFieldsOf,
+  noticeItemKey,
   readField,
   readLink,
   writeLink,
@@ -183,7 +184,16 @@ export function openSharedLink(search: string): void {
   // above raises one, and here it is the link's room, not a change.
   store.setState({
     selectedSlot: null,
-    toast: lines.length > 0 ? { id: Date.now(), key: "share.notice.except", notice: lines } : null,
+    // What each line is about, named now, while the link's room stands.
+    toast:
+      lines.length > 0
+        ? {
+            id: Date.now(),
+            key: "share.notice.except",
+            notice: lines,
+            noticeItems: lines.map((line) => noticeItemKey(line.field, line.to)),
+          }
+        : null,
   });
 }
 
