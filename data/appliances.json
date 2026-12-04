@@ -101,7 +101,7 @@
       "imageUrl": null,
       "requires": {
         "voltage": 120,
-        "amps": 12,
+        "amps": 15,
         "gasBTU": null,
         "water": true,
         "cfm": null
@@ -155,7 +155,7 @@
       "imageUrl": null,
       "requires": {
         "voltage": 120,
-        "amps": 12,
+        "amps": 15,
         "gasBTU": null,
         "water": true,
         "cfm": null
@@ -788,7 +788,7 @@
       "imageUrl": null,
       "requires": {
         "voltage": 120,
-        "amps": 3,
+        "amps": 15,
         "gasBTU": null,
         "water": false,
         "cfm": null

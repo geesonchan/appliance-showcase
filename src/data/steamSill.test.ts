@@ -186,20 +186,26 @@ describe("the install list", () => {
       expect(line?.en).toBe(`Oven opening starts ${sillIn}″ off the floor (the sheet allows ${low}″–${high}″, from the floor); ${enUnder}`);
     });
 
-    it("PODS302B: the line that was there keeps the handle and the circuit, as a steam oven", () => {
+    // 12f (丙): the handle line no longer carries the circuit; the line after it does,
+    // headed 「回路和断路器：」 (Leo, 2026-12-01: 「写法用丙。」, 「丙新加的那一条，开头用"回路和断路器："」).
+    it("PODS302B: the line that was there keeps the handle, as a steam oven; the circuit is the line after it", () => {
       openD(shape);
       setSill(15);
-      const line = ovenLines().find((l) => l.ruleId === "steam-oven");
-      expect(line?.zh).toBe("蒸烤箱下门把手在 37″；240V 40A 专用回路");
-      expect(line?.en).toBe("Steam oven lower door handle at 37″; 240V 40A dedicated circuit");
+      const lines = ovenLines();
+      const at = lines.findIndex((l) => l.ruleId === "steam-oven");
+      expect(lines[at]?.zh).toBe("蒸烤箱下门把手在 37″");
+      expect(lines[at]?.en).toBe("Steam oven lower door handle at 37″");
+      expect(lines[at + 1]).toEqual({ ruleId: "oven-circuit", severity: "info", zh: "回路和断路器：说明书写 240V 40A 专用回路；店里做法：240V 一般只有 30A、50A 两档，电器要 40A，电工一般备 50A 断路器", en: "Circuit and breaker: its manual, 240V 40A dedicated circuit; shop practice: 240V circuits come in 30A and 50A, so for a 40A appliance the electrician usually fits a 50A breaker" });
     });
 
-    it("PO302W: the same line calls it an oven, not a steam oven", () => {
+    it("PO302W: the same line calls it an oven, not a steam oven; the circuit is the line after it", () => {
       openD(shape, PO302W);
       setSill(10);
-      const line = ovenLines().find((l) => l.ruleId === "steam-oven");
-      expect(line?.zh).toBe("烤箱下门把手在 32″；240V 40A 专用回路");
-      expect(line?.en).toBe("Oven lower door handle at 32″; 240V 40A dedicated circuit");
+      const lines = ovenLines();
+      const at = lines.findIndex((l) => l.ruleId === "steam-oven");
+      expect(lines[at]?.zh).toBe("烤箱下门把手在 32″");
+      expect(lines[at]?.en).toBe("Oven lower door handle at 32″");
+      expect(lines[at + 1]).toEqual({ ruleId: "oven-circuit", severity: "info", zh: "回路和断路器：说明书写 240V 40A 专用回路；店里做法：240V 一般只有 30A、50A 两档，电器要 40A，电工一般备 50A 断路器", en: "Circuit and breaker: its manual, 240V 40A dedicated circuit; shop practice: 240V circuits come in 30A and 50A, so for a 40A appliance the electrician usually fits a 50A breaker" });
     });
 
     it.each([PO302W, ME301YP, MEM301WS])("%s: nothing on the list calls it a steam oven", (model) => {

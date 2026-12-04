@@ -14,6 +14,7 @@ import { useT } from "../i18n/useT";
 import { useAppStore } from "../store/useAppStore";
 import { useSelectedBlower, useSelection, useSlotLabel } from "../store/useSelection";
 import type { Severity } from "../data/rules";
+import { powerRows } from "../data/shopPractice";
 
 const DOT: Record<Severity, string> = {
   blocker: "bg-[#D93025]",
@@ -126,13 +127,10 @@ export function SpecCard() {
                 />
               </div>
             )}
-            <Row
-              label={t("spec.power")}
-              value={
-                `${utilities.power.voltage}V · ${utilities.power.amps}A` +
-                (utilities.power.dedicated ? ` · ${t("spec.dedicated")}` : "")
-              }
-            />
+            {/* Two rows where the shop's practice says more than the manual (12f). */}
+            {powerRows(t, utilities.power).map((row, i) => (
+              <Row key={i} label={row.label ?? t("spec.power")} value={row.value} />
+            ))}
             <Row
               label={t("spec.gas")}
               value={

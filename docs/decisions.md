@@ -12228,6 +12228,7 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     own deploy and its twenty files against the live site are not written down, since a commit cannot hold its own
     release; **the next round's first step checks them and writes them under item 13's "Shipped"** (Leo, 2026-12-01:
     「这次上线记录提交自己的部署核对，照前两次写一条待办，留给下一轮开工第一步。」).
+    *Done 2026-12-01: see item 13's "Shipped".*
   - 12f, every figure for a circuit on the page — **its turn now**, 12e-3 being live. CC's read-only plan is written, a
     first draft of 2026-11-24, kept local and not in the repository
     (`docs/plans/item12f-2026-11-20/raw/plan-2026-11-24/item12f-plan-draft1b.md`, corrected the same day; the version
@@ -12247,6 +12248,13 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     pages (Leo, 2026-12-01: 「MD24BS、MFGS4030RS 的说明书和 12f 别的问题一起答，现在不动。」). The makers' own files for
     the nine machines with no manual here are listed, nothing downloaded (local:
     `docs/plans/item12f-2026-11-20/raw/manuals-2026-12-01/task2-manuals.md`). Nothing in it decided.*
+    *Note, 2026-12-03: answered by Leo (2026-12-01 and 2026-12-02; his words under 12f, below) and built to its formal
+    plan (`docs/plans/item12f-2026-11-20/item12f-formal-plan.md`), not committed yet: 丙 — the oven's circuit a line of
+    its own, 「回路和断路器：」, the manual's figure and the shop's practice written apart; PH36HWS and the two dishwashers
+    15A; the uprate line with the shop's practice for a 50A machine in a 240V 40A opening. Seen by Leo in a local
+    preview, main chunk `index-CWdd_Z0T.js` (local: `docs/plans/item12f-2026-11-20/raw/impl-2026-12-02/steps.log`;
+    Leo, 2026-12-02: 「预览可以。」, the list only; 2026-12-03: 「预览可以，这次几处都看过了。」); the full suite, the commit and
+    its release to come.*
   - 13, tapping what is already chosen rebuilds the room — live, `8432ceb` (2026-12-01, main chunk `index-CgwJkUYK.js`;
     built to its formal plan, `docs/plans/item13-2026-11-29/item13-formal-plan.md`; item 13, "Shipped"). *(Until
     2026-12-01: "not started; waits for its turn (a plan first).")*
@@ -12257,6 +12265,10 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
     sliders' figures), tapped again, change nothing. Seen by Leo in a local preview, main chunk `index-CblLwoPy.js`
     (local: `docs/plans/item13-2026-11-29/raw/steps.log`; Leo, 2026-12-01: 「预览可以。」); the full suite, the commit
     and its release to come. The sliders' own rebuild is 13-2, below.*
+  - The link notice's fallback that cannot be closed after a package switch (registered 2026-12-03; its entry after
+    13-2, below) — **its own round, after 12f is live** (Leo, 2026-12-03: 「链接提示出错这件事单独一轮修，排在 12f 上线之后。」); on the live
+    site since before 12f and item 13. A trial fix and the first draft of its plan are local
+    (`docs/plans/item12f-2026-11-20/raw/linknotice-2026-12-03/`); Leo's four answers to the draft are under its entry.
   - 12a-2, the U's right leg without an under-cabinet light — a first draft of its plan (2026-11-16); waits for its
     turn and Leo's answers.
   - 14, point 9 (the hood over a professional range) — on hold; waits for Leo's rule. Point 7 decided (2026-11-13),
@@ -13892,6 +13904,179 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
         40A 改成 50A。」
       *Note, 2026-11-23: the list of 2026-11-20 has twenty opening currents with no source found; they wait for Leo one
       by one (the list's 「请逐条认」), none to be inferred from another.*
+      - **Leo's answers, 2026-12-01** (to the first draft of 2026-11-24 and the answer sheet of 2026-11-29), word for
+        word: 1 「写法用丙。」 2 「丙新加的那一条，开头用"回路和断路器："，英文 Circuit and breaker:。」 3 「清单因此多一条，可以。」
+        4 「店里做法那段话，清单写全，规格卡和配置单写短的。」 5 「店里做法管所有 240V、电器要 40A 的地方，D 的 L 型和 U 型也管。」
+        6 「英文用 shop practice。」 7 「PH36HWS 的电流改成 15A，出处是安装指南印刷第 7 页的 15A 回路。」
+        8 「规格卡电源那一行写回路的数，不写机器自己的用电量。」酒柜、两台 Zephyr、JVM、T18IW100SP 这几台的 15A 不改。
+        9 「20 条开口电流，我认第 10 条（咖啡机位 120V 15A）和第 18 条（D 的烤箱塔 240V 40A）。其余 18 条登记成页面不显示、出处未核，
+        不类推，不改数。」 10 「缺的说明书，只从 Bosch、Thermador 自己的网站下载清单里列出的那些，我同意。」MD24BS 和 MFGS4030RS
+        官网没有安装说明的，照实写查不到，不拿通用的说明书顶。
+        Left as they are this round, his words the same day: 1 「专线」后缀照旧。 2 PHxxGWS 配某些风机要 20A 断路器那句不写进页面，
+        登记一条。 3 slots.json 第 208、382 行不动。 4 风机的电流页面不显示，不用处理；11-24 那稿里"页面各 15A"的说法加注明更正。
+        5 README 和原页对不上的几处，这一轮顺手改正，只动文档，逐处列新旧原文。
+      - **Leo's answers, 2026-12-02** (to the formal plan of 2026-12-01), word for word: 「12f 的正式计划我确认了，可以动手。
+        先改计划里几处，再照计划做。」
+        Q1 「扩容那句照出，后面带上店里做法。」照你计划里丙的原文：中：现有回路需扩容至 50A（店里做法：240V 40A 的回路电工一般已备 50A
+        断路器，请电工确认） 英：Existing circuit must be uprated to 50A (shop practice: a 240V 40A circuit usually already has
+        a 50A breaker; have the electrician confirm) 这一句也进 reviewed.json。只在开口是 240V 40A 时带括号里那半句；别的扩容情况照旧。
+        Q2 「HIS8055U 这一轮不改，只登记。」登记写清两本各写什么、页码，和"需新增 240V/50A 专线"那句要一起定。
+        Q3 「两台洗碗机写 15A。」出处写安装说明那句"15 or 20 amps"和页码。改完用 dump 核清单没有多出扩容的提示；多出来就停下来报。
+        Q4 「T36FT820NS 不改，留 15A。」和 T18IW100SP 同样处理，文档里写明规格表的原文。
+        Q5 只记下，不改。
+        Q6 「下载的 16 本说明书不放进仓库。」文档里写只在本地，并写厂家的地址；README 不加行。
+        The plan's section 12: 1 「B、E 烤箱塔换这两台时，清单不加电流那一条，只在规格卡和配置单上写。」 2 「rule.ovenCircuit.manual
+        不要。」今天没有房间用到的句子不进词典。 3 README 第 31 行加 PH36HWS 出处那一句，可以。
+        The new sentences: 计划第四节的 1、2、3、5、6、7 六句和上面 Q1 那一句，中英文我都认，可以写进 reviewed.json。
+        The plan changed in one place: shopBreakerFor 的条件写成：240V、大于 30A、小于 50A → 50；别的都是 null。50A 以上的不许算成
+        50。测试里加 240/60 → null；故意改坏里加一条：把上限去掉，这一条要红。
+      - **Leo, 2026-12-02, his second message** (after the first build, before he looked at the preview), word for word:
+        「amp-upgrade-shop 加一个条件：换进来的机器正好要 50A。只有 240V 40A 的开口换进 50A 的机器时，才出带括号的那句。」
+        「amp-upgrade 的排除条件和它正好互补：只排除"240V、40A 的开口、机器要 50A"这一种，别的照旧出原来那句。」
+        「加测试：任何一种"机器要的安培比开口大"的组合，两句里正好出一句，不多不少；240V 40A 的开口换进要 60A 的机器，出原来那句，
+        不带括号。故意改坏：去掉"正好 50A"这个条件，这一条要红。」 「data/rules.json 不在计划第七节的清单里，你改了才报的。这次是 Q1
+        要的，可以；以后先报再改。」 On a pixel: 「你报的 (846, 468) 核对一下坐标：登记的第三种抖动是 D 一字型安装页画布上的 (810, 412)，
+        等于整个画面的 (846, 468)。是同一个点就照已知的第三种处理，不登记第四种；不是就照实报。」 (Checked: the same point, the
+        canvas's (810, 412) on the whole screen; the third known jitter, no fourth registered.) His answers to four
+        questions: 1 「出处写在 powerLine.test.ts 的表里，数据不加出处字段。」 2 规则用 {amps} 可以，靠上面第一条的条件保证只出 50A。
+        3 「说明书写的是 30A 或 50A 的烤箱，不出回路那一条。」 4 不登记第四种抖动，见第三条。 5 12a-2 等 12f 这一轮收完再补拍，现在不拍。
+        The same evening, after the rebuilt preview: 「预览可以。三条规则的拆法可以，rules.ts 不动。」 — having seen the list only
+        (Leo, 2026-12-03: 「预览我只看了清单，别的几处明天看。」); then, 2026-12-03: 「预览可以，这次几处都看过了。」
+      - **The shop's practice, where it reaches** (his answers 2, 4, 5 and 6 of 2026-12-01, to the rule registered
+        2026-11-18 above, whose words are not changed): a 240V machine asking more than 30A and less than 50A is given a
+        50A breaker; a 120V machine, or a manual's own 30A or 50A, is not touched, and a 60A is never written 50
+        (2026-12-02). Today that is PODS302B and PO302W, 240V 40A: in D's oven opening (L, U and one wall) the list's
+        line 「回路和断路器：…」 and the spec card's and the quote's two rows 「电源（说明书）」 and 「电源（店里做法）」; in B's and E's
+        oven tower the spec card and the quote only (the plan's section 12, his answer 1). In code it is written once,
+        `shopBreakerFor` in `src/data/shopPractice.ts`, which the list, the spec card and the quote all ask; in words
+        twice, `rule.ovenCircuit.shop` (the list, in full) and `spec.shopBreaker` (the spec card and the quote, short).
+        HANDOFF's "The shop's practice and a manual's figure are written apart" points here.
+      - **Where it shows** (counted on the 758 rooms of `8b5c5fd`'s answer probe; local,
+        `docs/plans/item12f-2026-11-20/raw/plan-2026-12-01/count12f.out`): the circuit line in 143 rooms (D's L 111, U
+        30, one wall 2); the two rows on the spec card and in the quote in 155 (those 143 and B's and E's oven tower with
+        either machine, 12); PH36HWS's 15A on its spec card and in the quote in 147 (A's L 110, U 14, one wall 15, and 8
+        with it swapped into B, D or E); the bracketed uprate line in 2 (MEM301WS into D's L and U).
+      - **The uprate line in four rules** (Q1 and his second message; 2026-12-02: 「三条规则的拆法可以，rules.ts 不动。」). The rule
+        engine (`src/data/rules.ts`, not changed) fires a rule when every one of its conditions holds; it has no "or".
+        The bracketed line, `rule.ampUpgradeShop`, is one rule, `amp-upgrade-shop`: a 240V 40A opening and a machine
+        asking exactly 50A. The plain line, `rule.ampUpgrade`, must stand everywhere else a machine asks more than its
+        opening — "not (240V and 40A and 50A)" — so it is three rules with the same words, each one piece of it:
+        `amp-upgrade` (an opening not 40A; the rule there before, given that one condition more),
+        `amp-upgrade-40a-not-240v` (a 40A opening not 240V) and `amp-upgrade-240v-40a-not-50a` (a 240V 40A opening, the
+        machine not 50A). The four stand in `data/rules.json` where `amp-upgrade` stood, so the list's order is the same;
+        each carries his words in its `basis`. Guarded in `src/data/shopPractice.test.ts`: for every opening and machine
+        current at 120V and 240V, exactly one of the two lines wherever the machine asks more than its opening and
+        neither otherwise; a 60A machine in a 240V 40A opening gets the plain line, no brackets.
+      - **The figures changed and their sources** (written in `src/data/powerLine.test.ts`'s table beside each machine,
+        not in the data: his answer 1 of the second message; each of its 44 rows names the manual and page, or that none
+        was found):
+        - PH36HWS, 3A to 15A (answer 7): `docs/reference/ph36hws-install.pdf`, printed page 7 (file page 11), "The unit
+          requires a 120V AC, 60Hz. 15A branch circuit". The 3A had no source in any manual here.
+        - SHV78CM3N and SHX78CM5N, 12A to 15A (Q3): their installation instructions `9001831461_A.pdf`, printed page 6,
+          and `9002059335_A.pdf`, file page 9 (no number printed on it), the same sentence: "connected to a
+          dishwasher-dedicated, properly grounded electrical circuit with a fuse or breaker rated 15 or 20 amps". Their
+          spec sheets' "Current 12 Amps" (page 1, no number printed) is the machine's own draw, not the circuit (answer
+          8). Both covers say "Dishwasher" only, no model; they are the files the two models' own product pages list.
+          No uprate line came of it: 0 new in the three dumps.
+      - **Registered, not changed**:
+        - **HIS8055U** (Q2): its spec sheet, page 1 (no number printed), "Circuit breaker 40 A" and "Volts 208V / 240V";
+          its installation instructions `9001805168_D.pdf` (English and French), printed page 13, "Use only cord kits
+          rated 208/240 volts, 50 amperes" and "a correctly polarized 240-Volt circuit", with no breaker size given;
+          `9001805279_C.pdf`, the same book in Spanish, page 13, the same 50-ampere cord. The page writes 240V 50A (the
+          spec card and the quote, and the list's 「需新增 240V/50A 专线」 where it is swapped into a range opening, 12
+          rooms, `count12f.out`). A breaker and a cord kit, so written "not the same", not "wrong"; to be settled
+          together with 「需新增 240V/50A 专线」.
+        - **T36FT820NS stays 15A** (Q4), as T18IW100SP does: its spec sheet, "Page 2 of 4", "Required Power Supply
+          110-127 V, 60 Hz, 10 Amp". Its installation instructions `9001590388_C.pdf`, 24 pages: no current on any page
+          with text; its 14 pages of drawings not read one by one. (T18IW100SP's sheet, page 2: "110-120 V, 60 Hz, Min
+          10 Amp", `docs/reference/README.md`.)
+        - **PHxxGWS and a 20A breaker** (left as it is, his second point of 2026-12-01): not written on the page.
+          `docs/reference/ph36hws-install.pdf` printed page 7 (file page 11), "The VTN2FZ blower in conjunction with a
+          PHxxGWS requires a 20 amp circuit breaker", and printed page 15 (file page 19), "The VTR1330 blower in
+          conjunction with a PHxxGWS requires a 20 amp circuit breaker"; `docs/reference/vcin36gws-manual.pdf` printed
+          page 9, "The VTN2FZ and VTN2DA blowers in conjunction with a PHxxGWS require a 20A circuit breaker". Whether it
+          holds for PH36HWS (an HWS, not a GWS) and VCIN36GWS, not checked.
+        - **PRG304WH** (Q5, noted only): the installation instructions `8001265281_A.pdf` name it on the cover, but the
+          table "Dedicated circuit" on printed page 17 has Pxx366Wx and Pxx305Wx ("120 VAC 15 Amps") and no Pxx304; its
+          15 A is its spec sheet's alone ("Circuit Breaker 15 A", "Page 1 of 5"), the same as the page.
+        - Not found: MD24BS's installation instructions (none on Thermador's pages; its spec sheet, "Page 1 of 3",
+          "Circuit Breaker 15 A", the same as the page) and anything for MFGS4030RS (Maytag; on neither Bosch's nor
+          Thermador's pages). No generic manual stands in for either (answer 10).
+        - The fans' currents (VTI2FZ, VTN2FZ, VTR2FZ) are not on the page (the quote's fan row gives the make, model,
+          mounting, CFM and price only); the draft of 2026-11-24 said "页面各 15A", corrected by a note beside its line
+          156, the line itself not changed (local, `docs/plans/item12f-2026-11-20/raw/plan-2026-11-24/item12f-plan-draft1b.md`).
+        - In `docs/reference/README.md`, nine rows put right against their pages, docs only (left as it is, his fifth
+          point of 2026-12-01; the old and the new words, the formal plan's section 10, item 7), and row 31 given
+          PH36HWS's page 7 (the plan's section 12, his answer 3).
+      - **The twenty opening currents** (answer 9; the answer sheet, local:
+        `docs/plans/item12f-2026-11-20/raw/prep-2026-11-29/4-answer-sheet.md`; line numbers as at `05be262`, which 12f
+        does not change). Confirmed by Leo:
+        - no. 10, `data/slots.json` line 423, the coffee machine's opening, 120V 15A;
+        - no. 18, `data/packages.json` line 349, D's oven tower in the L and the U, 240V 40A.
+        The other eighteen, each **not shown on the page, its source not checked, not inferred from another, its figure
+        not changed**:
+        - no. 1, `data/slots.json` line 33, the refrigerator, 120V 15A;
+        - no. 2, line 79, the range, 120V 15A;
+        - no. 3, line 121, the hood, 120V 15A;
+        - no. 4, line 165, the dishwasher, 120V 15A;
+        - no. 5, line 208, the cooktop, 240V 50A;
+        - no. 6, line 249, the microwave drawer, 120V 20A;
+        - no. 7, line 289, the wine cooler, 120V 15A;
+        - no. 8, line 338, the freezer column, 120V 15A;
+        - no. 9, line 382, the oven tower, 240V 40A;
+        - no. 11, line 458, the second dishwasher, 120V 15A;
+        - no. 12, line 501, the second wine cooler, 120V 15A;
+        - no. 13, `data/packages.json` line 111, B's hood, 120V 15A;
+        - no. 14, line 139, B's oven tower, 240V 50A;
+        - no. 15, line 163, B's wine cooler, 120V 15A;
+        - no. 16, line 296, D's wine cooler, 120V 15A;
+        - no. 17, line 324, D's hood, 120V 15A;
+        - no. 19, line 513, E's oven tower, 240V 50A;
+        - no. 20, line 559, E's cooktop, 240V 50A.
+        (`data/packages.json` line 442, D's oven on one wall, 240V 50A, is not among the twenty: its source is Leo's
+        first sentence of 2026-11-18, above.)
+      - **The manuals read for it** (answer 10; Q6): 16 files, 40,512,974 bytes, downloaded 2026-12-01
+        23:01:09-23:01:27 from the makers' own server, the files Bosch's and Thermador's product pages link to, **kept
+        local only**: not in the repository, no row in `docs/reference/README.md`. Local:
+        `docs/plans/item12f-2026-11-20/raw/manuals-2026-12-01/pdf/`, their SHA-256 in `pdf-sha256.txt` beside it, each
+        file's address and size in `raw/plan-2026-12-01/download-list.txt`, the download's times in `steps.log` beside it; the pages' text in
+        `raw/plan-2026-12-01/pdftext/`. Each is at `https://media3.bsh-group.com/Documents/` and its name:
+        - HIS8055U: `19837387_HIS8055U%20Spec%20Sheet.pdf` (spec sheet), `9001805168_D.pdf` and `9001805279_C.pdf`
+          (installation);
+        - SHV78CM3N: `20595216_SHV78CM3N%20Spec%20Sheet.pdf`; SHX78CM5N: `20595224_SHX78CM5N%20Spec%20Sheet.pdf`; both:
+          `9001831461_A.pdf` and `9002059335_A.pdf` (installation), and SHV78CM3N's `9001568307_C.pdf` (a door template);
+        - PRG304WH: `MCDOC02915548_PRG304WH-30-INCH-GAS-PRO-HARMONY-RANGE-Specifications.pdf`; PRG366WH:
+          `MCDOC02915552_PRG366WH-36-INCH-GAS-PRO-HARMONY-RANGE-Specifications.pdf`; both: `8001265281_A.pdf`;
+        - MD24BS: `25077284_MD24BS-24-INCH-BUILT-IN-MICROWAVE-DRAWER-Specifications.pdf`;
+        - T36BT120NS: `25548995_T36BT120NS-36-INCH-PRE-ASSEMBLED-FRENCH-DOOR_REFRIGERATOR-2_DRAWER-PROFESSIONAL_HANDLES-Specifications.pdf`;
+        - T36FT820NS: `16934582_T36FT820NS-36-INCH-STAINLESS-STEEL-FREESTANDING-FRENCH-DOOR-BOTTOM-FREEZER-PROFESSIONAL-HANDLES.pdf`
+          and `9001590388_C.pdf` (installation);
+        - T36IT100NP: `25549011_T36IT100NP-36-INCH-BUILT-IN-FRENCH-DOOR_REFRIGERATOR-2-DRAWER-PANEL-READY-Specifications.pdf`.
+        Where they agree with the page: PRG366WH 15 A (its sheet, and `8001265281_A.pdf` printed page 17), MD24BS 15 A,
+        T36BT120NS and T36IT100NP 15 Amp (their sheets, page 2).
+      - **Built, 2026-12-02, not committed yet**, to its formal plan (`docs/plans/item12f-2026-11-20/item12f-formal-plan.md`;
+        its pictures in `small/` beside it, 11 files, 1,443,070 bytes, the originals kept local): 15 files —
+        `src/data/shopPractice.ts` (new), `src/data/useChecklist.ts`, `src/ui/SpecCard.tsx`, `src/ui/QuotePage.tsx`,
+        `data/appliances.json` (three `amps` alone: PH36HWS, SHV78CM3N, SHX78CM5N), `data/rules.json`,
+        `src/i18n/en.json`, `src/i18n/zh.json`, `src/i18n/reviewed.json` (the six sentences and Q1's, each in both
+        languages), the new tests `src/data/shopPractice.test.ts`, `src/data/powerLine.test.ts`,
+        `src/data/ovenCircuit12f.test.ts` and `tests/power12f.test.ts`, and two older tests moved to the new lines,
+        `src/data/steamSill.test.ts` (4 cases) and `src/data/underOven12d.test.ts` (1), each case with its old and new
+        words and the answer it follows (local, `raw/impl-2026-12-02/old-tests-changed.md`). Its proof (local, under
+        `docs/plans/item12f-2026-11-20/raw/impl-2026-12-02/`, each step's times and exit code in `steps.log`): the unit
+        suite 160 files, 5,073 passed (`unit-q1b-suite.json`); red first in a clean worktree of `05be262` with the final
+        tests (`red-old-q1b.json`, `red-old-b-q1b.json`); eight breaks made one at a time, each red, all 586 green when
+        put back (`breaks12f-q1b.out`); `tests/power12f.test.ts` 9 of 9 (`browser-q1b.json`); the three dumps against
+        `05be262`'s, one wall 2 rooms changed, the L 112 (111 the handle line, 1 the uprate), the U 31 (30 and 1), 0
+        paths differing outside the findings, 0 findings other than the old one rewritten by 12f's rule, 0 new uprate
+        lines (`dumpCompare12f-q1b.out`); the build against `05be262`'s, 18 of 20 files the same, the main chunk and
+        `index.html` differing (`build-files-diff-q1b.txt`); the 15 files' checksums (`sums-final-q1b.txt`). Pixels,
+        shot on the first build of 2026-12-02 (`index-CnXRQeti.js`) and not again after the rules changed, since none
+        of the 45 states shows the list: the canvas the same in 45 of 45, the screen one pixel at (144, 225) in one
+        (`pixels/compare.log`); the 30 default rooms, (144, 225) on the screen in three and (810, 412) on D's one-wall
+        install canvas, both known jitters: shot again three times on both builds, (144, 225) came and went on each,
+        (810, 412) 0 in all three pairs (`pixels/roomsV.out`, `reshoot.out`). Main chunk
+        `index-CWdd_Z0T.js`.
   13. **13**: tapping the package, layout or hood already chosen rebuilds the whole room;
       - **Leo's answers, 2026-11-30** (to the first draft of its plan, 2026-11-29), word for word:
         1 「再点一次已选中的套餐，完全不动，卡片也不关。」 2 「换过型号、镜头还停在那个位置时，再点一次已选中的不算重建；之后关卡片，
@@ -13920,6 +14105,19 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
         (`13-repro-0-mode-before.jpg`, `13-repro-0-mode-after.jpg`); package D again (`13-repro-1-package-before.jpg`,
         `13-repro-1-package-after.jpg`); a layout choice again (`13-repro-2-layout-before.jpg`,
         `13-repro-2-layout-after.jpg`); the hood again (`13-repro-3-hood-before.jpg`, `13-repro-3-hood-after.jpg`).
+      - **The release commit's own release: `05be262`** (docs only; checked as the next round's first step,
+        2026-12-01; Leo, 2026-12-01: 「这次上线记录提交自己的部署核对，照前两次写一条待办，留给下一轮开工第一步。」). Before the
+        push, CI's three commands in a fresh worktree of `05be262`, 2026-12-01: `npm ci` 22:29:53-22:30:03, `npm run
+        test:unit` 22:30:03-22:31:02 (157 files, 4,779 passed), `npm run build` 22:31:02-22:31:21, each exit 0; pushed
+        22:31:28-22:31:31 (`8432ceb..05be262`). Pages run 46825320403: build 22:31:37-22:32:53 and deploy
+        22:33:00-22:33:09 (local time, GitHub's record), each a success. Built at `05be262` with the counter's address
+        in a fresh worktree with its own `npm ci` (2026-12-01 22:58:20-22:58:41, exit 0): `index-wJ8WjT17.js`, 741,348
+        bytes. Compared with the twenty files fetched from the live site (22:58:42-22:58:50): **twenty of twenty the
+        same byte for byte**. Against `8432ceb`'s live files (fetched 2026-12-01 17:26:30) only the main chunk and
+        `index.html` differ; the other 18 are the same byte for byte. The output is local, under
+        `docs/plans/item13-2026-11-29/raw/release-record-13/` (`live-check-05be262/`, and beside it the CI's logs
+        `ci-npm_ci.log`, `ci-npm_run_test_unit.log`, `ci-npm_run_build.log` and `push.log`; the steps in
+        `docs/plans/item13-2026-11-29/raw/steps.log`), not committed.
   13-2. **A wall slider held at the shortest length that fits builds the room again on every move** *(registered
       2026-11-30, found by item 13's slider check; Leo, 2026-11-30: 「滑杆拖回原来的数，这一轮只查不修；有同样的毛病就另登记。」)*.
       Dragging the back wall's thumb on past the shortest length the room fits at, or pressing the left arrow at the
@@ -13932,6 +14130,48 @@ before his order was kept here; Leo, 2026-11-22: 「计划第 14 节的文档更
       slider builds only when the length changes (the back wall 24 events, 12 builds; the island's length 4 and 4).
       (Local: `docs/plans/item13-2026-11-29/raw/slider-old.json`, `slider-new.json`, `slider-detail-*.json`.) Registered,
       not mended.
+  The link notice (no number given). **After an incomplete link, a package switch with its notice still up puts
+      up a fallback that cannot be closed** *(registered 2026-12-03; found 2026-12-02 when Leo looked at 12f's
+      preview)*. Leo's words, 2026-12-03: 「和 12f、第 13 项都无关，是线上早就有的毛病。」
+      - **How it is met**: a link missing some of its items opens with the notice 「这个链接有 N 项无法照原样显示，已按默认
+        显示。」 — a link written by hand (CC's 12f report gave Leo `http://localhost:4173/?v=2&pkg=D&shape=L&lang=zh`, 33
+        items) or any link with an item cut out. With the notice left up, another package is chosen; switching package
+        does not put the notice away (D23). The notice draws each of its lines again, naming each line's item by the
+        room now shown; an opening the new package does not have (D's coffee machine and second dishwasher, E's cooktop
+        and others) throws `TypeError: Cannot read properties of undefined (reading 'labelKey')` (`slotLabelKey` in
+        `src/ui/machineLabel.ts`: `SLOT_BY_ID` holds the present package's openings only). The link notice's fence
+        catches it and shows its fallback, 「这一块暂时显示不了，请点"重试"或换个套餐。」, which will not go: Retry draws the
+        notice again and it throws again; the notice's own × went with the part that failed; the fallback has Retry
+        and no Close. The switches that meet it, over every shape: D to A, B, C or E; E to A, B, C or D; A's and C's U to E.
+      - **On the live site**: the same on `05be262`'s build and `8b5c5fd`'s, the fallback showing at the same 14 of each
+        run's 90 steps, and Leo's own two ways reproduced on `05be262`'s build and on 12f's alike; so neither
+        12f nor item 13 brought it. Local: `docs/plans/item12f-2026-11-20/raw/fence-2026-12-02/` (`old05-all.txt`,
+        `old8b5-all.txt`, `old05-leo.txt`, `new-leo.txt`, `steps.log`).
+      - **Leo's decisions, 2026-12-03**, word for word: 「链接提示出错这件事单独一轮修，排在 12f 上线之后。」
+        「修法照你的计划：打开链接时把每一行的项目名定下来；兜底提示给链接提示加关闭；补测试。」不用退回 slots.json 名字的那种小改法。
+        「换套餐时不收起链接提示，D23 不改。」 As he gave them for this entry the same day: 「单独一轮修，排在 12f 上线之后。」
+        「修法照计划：打开链接时把每一行的项目名定下来；兜底提示加关闭；补测试。」 「换套餐时不收起链接提示，D23 不改。」
+      - **His four answers to the trial fix, 2026-12-03, kept for that round**, word for word:
+        「关闭以后把出错的标记一起清掉，加测试守。」 (the fence's mark that the part failed, `failedNow` in
+        `src/ui/PartFence.tsx`, which the trial's Close leaves set), 「提示行的写法搬进 shareNoticeText.ts，可以。」
+        「浏览器测试测 D 换 A 和 E 换 C 就够。」 「两个测试文件的名字可以。」 (`src/store/linkNotice.test.ts`,
+        `tests/linkNotice.test.ts`).
+      - **The trial fix, 2026-12-03**, in a scratch worktree (`05be262` with 12f's 15 files, byte for byte), not merged:
+        `src/store/openLink.ts` names each line's item when the link opens, into the notice's new `noticeItems`
+        (`src/store/useAppStore.ts`); the notice's lines written by a new `src/ui/shareNoticeText.ts`, moved out of
+        `src/ui/SceneControls.tsx` as they were, then reading `noticeItems` first; and the link notice's fence given
+        `onClose={dismissToast}`. Its tests: `src/store/linkNotice.test.ts` (123 cases over 120 links: every package
+        and shape, the shortened link and the full link with one opening's model cut out, each switched to every other
+        package and shape) and `tests/linkNotice.test.ts` (6: D to A and E to C at 1440 by the mouse and on a phone by
+        a finger, and a forced failure closed by its Close). Red first on the code without the fix: unit 40 of 123, all
+        372 failure lines the same `labelKey` throw, none a wrong word (`unit-red-old5.json`,
+        `unit-red-old5-byLink.txt`; the three runs before it the test's own mistakes, each written in `steps.log`);
+        browser 6 of 6 (`browser-red-old2.json`). With the fix: 123 of 123 (`unit-green.json`); the unit suite 161
+        files, 5,196 passed (`unit-suite.json`); one at a time, linkNotice 6 of 6, partFence 19, shareLink 5,
+        shareLinkCut 67, shareNotice 6, sameChoice13 18, power12f 9 (`green-counts.txt`); two breaks, each red in its
+        own cases and green when put back (`breaks.txt`). The first draft of its plan, `linknotice-plan-draft1.md`.
+        All local, under `docs/plans/item12f-2026-11-20/raw/linknotice-2026-12-03/` (`steps.log`, `fix.diff`, copies of
+        the new files). Registered; nothing on the page changed.
   12a-2. **A U's right leg has no under-cabinet light: at night its strip is much darker than the back
       wall's** *(registered 2026-11-15; named 12a-2 so that 12b keeps its name)*. Leo's words: 「U 型右段
       没有柜下灯条，夜晚那一条墙比后墙暗很多。」 His order: 「只登记，不动手……顺序排在 12a 之后、12b 之前，写进顺序那一处。

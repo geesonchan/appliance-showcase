@@ -31,6 +31,7 @@ import { overhangSupportZone } from "./overhang";
 import { cabinetUnderCooking, isRangetop } from "./cookingSurface";
 import { RANGETOP_PROPORTIONS } from "./rangeModel";
 import type { Appliance, SlotId } from "../types";
+import { shopBreakerFor } from "./shopPractice";
 
 export interface Checklist {
   findings: Finding[];
@@ -356,7 +357,6 @@ function steamOven(selection: Record<SlotId, Appliance>): Finding[] {
   const slot = slotId ? SLOT_BY_ID[slotId] : undefined;
   if (!slotId || !oven || !slot) return [];
   const sillIn = round8(slot.position[1] * 12);
-  const amps = slot.utilities.power?.amps ?? oven.requires.amps ?? 40;
   // 「蒸烤箱」 only for a steam oven (Leo, 2026-11-16, 12b, D-1): PO302W is a
   // double oven with no steam, and was called one here.
   const steam = isSteamOven(oven);
@@ -415,14 +415,30 @@ function steamOven(selection: Record<SlotId, Appliance>): Finding[] {
   }
   // The lower door's handle, where the list said it before: D's oven slot, in
   // the L, the U and on one wall.
+  // The circuit is no longer on it (12f, 丙): a line of its own after it, headed
+  // 「回路和断路器：」, the manual's figure (the oven's own) and the shop's breaker
+  // (Leo, 2026-12-01: 「写法用丙。」「丙新加的那一条，开头用"回路和断路器："」). Only
+  // where the shop's practice says something: an oven whose manual already says
+  // 30A or 50A gets no circuit line (2026-12-02: 「rule.ovenCircuit.manual 不要。」).
   if (slotId === "slot-oven" && isDouble(oven)) {
     lines.push({
       ruleId: "steam-oven",
       severity: "info",
       messageKey: steam ? "rule.steamOven.handle" : "rule.doubleOven.handle",
       slot: slotId,
-      params: { handleIn: round8(sillIn + STEAM_OVEN.lowerHandleIn), amps },
+      params: { handleIn: round8(sillIn + STEAM_OVEN.lowerHandleIn) },
     });
+    const manualAmps = oven.requires.amps;
+    const breaker = manualAmps === null ? null : shopBreakerFor(oven.requires.voltage, manualAmps);
+    if (manualAmps !== null && breaker !== null) {
+      lines.push({
+        ruleId: "oven-circuit",
+        severity: "info",
+        messageKey: "rule.ovenCircuit.shop",
+        slot: slotId,
+        params: { amps: manualAmps, breaker },
+      });
+    }
   }
   return lines;
 }

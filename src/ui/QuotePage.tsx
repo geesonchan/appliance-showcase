@@ -15,6 +15,7 @@ import { useAppStore } from "../store/useAppStore";
 import { copyText } from "./copyText";
 import { useActivePackage, useSelectedBlower, useSelection } from "../store/useSelection";
 import type { Severity } from "../data/rules";
+import { powerRows } from "../data/shopPractice";
 
 const DOT: Record<Severity, string> = {
   blocker: "bg-[#D93025]",
@@ -227,7 +228,8 @@ function Row({ line, quote }: { line: QuoteLine; quote: Quote }) {
   const { utilities } = line;
 
   const services = [
-    `${utilities.power.voltage}V · ${utilities.power.amps}A`,
+    // The spec card's rows, without its "dedicated circuit" (12f).
+    ...powerRows(t, { ...utilities.power, dedicated: false }).map((row) => (row.label ? `${row.label} ${row.value}` : row.value)),
     utilities.gas && `${t("spec.gas")} ${inchText(utilities.gas.pipeSize)}`,
     utilities.water &&
       `${t("spec.water")} ${[

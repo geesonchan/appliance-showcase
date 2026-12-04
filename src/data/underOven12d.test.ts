@@ -112,7 +112,7 @@ function ovenLines(slot: SlotId) {
     Object.entries(store().selection).map(([s, id]) => [s, APPLIANCE_BY_ID[id as string]]),
   ) as Record<SlotId, Appliance>;
   return checklistFor(selection, null)
-    .findings.filter((f) => f.slot === slot && ["oven-sill", "steam-oven"].includes(f.ruleId))
+    .findings.filter((f) => f.slot === slot && ["oven-sill", "steam-oven", "oven-circuit"].includes(f.ruleId))
     .map((f) => ({
       ruleId: f.ruleId,
       zh: sayWith((k, v) => translate("zh", k, v), f.messageKey ?? "", f.params),
@@ -135,7 +135,7 @@ describe("the install list: 12b's line, in 12b's reviewed words", () => {
     });
   });
 
-  it("D on one wall with PODS302B: the line, and the old one with the handle and the circuit only", () => {
+  it("D on one wall with PODS302B: the line, the old one with the handle only, and the circuit's own line (12f)", () => {
     open("package-d", "one-wall");
     store().selectAppliance("slot-oven", "thermador-pods302b");
     expect(ovenLines("slot-oven")).toEqual([
@@ -144,13 +144,20 @@ describe("the install list: 12b's line, in 12b's reviewed words", () => {
         zh: "烤箱切口底离地 15″（规格表允许 4-3/4″–18-3/4″，从地面量）；下面是一个抽屉，高 11″",
         en: "Oven opening starts 15″ off the floor (the sheet allows 4-3/4″–18-3/4″, from the floor); under it one drawer, 11″ tall",
       },
-      // The circuit is the opening's, as before 12d: on one wall D's tower is wired
-      // for MEM301WS, 50A, and the list said 「240V 50A」 here before (4f4351b's dump),
-      // where the rough-in says PODS302B's 40A — registered, not changed (12d).
+      // Until 12f the circuit here was the opening's, 「240V 50A」 (on one wall D's tower
+      // is wired for MEM301WS). 12f (丙) takes it off the handle line and says the oven's
+      // manual, 40A, and the shop's 50A breaker in a line of its own (Leo, 2026-12-01:
+      // 「店里做法管所有 240V、电器要 40A 的地方」); the 50A he passed on 2026-11-18
+      // (「一字型D的电路，清单写50A是对的」) is now said by the shop's half.
       {
         ruleId: "steam-oven",
-        zh: "蒸烤箱下门把手在 37″；240V 50A 专用回路",
-        en: "Steam oven lower door handle at 37″; 240V 50A dedicated circuit",
+        zh: "蒸烤箱下门把手在 37″",
+        en: "Steam oven lower door handle at 37″",
+      },
+      {
+        ruleId: "oven-circuit",
+        zh: "回路和断路器：说明书写 240V 40A 专用回路；店里做法：240V 一般只有 30A、50A 两档，电器要 40A，电工一般备 50A 断路器",
+        en: "Circuit and breaker: its manual, 240V 40A dedicated circuit; shop practice: 240V circuits come in 30A and 50A, so for a 40A appliance the electrician usually fits a 50A breaker",
       },
     ]);
   });

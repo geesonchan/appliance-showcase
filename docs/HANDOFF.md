@@ -868,7 +868,10 @@ work this way.
 - **The shop's practice and a manual's figure are written apart**: the rule
   uses the shop's (the shop's installation distance, 30" and 24"); the
   manual's minimum and maximum are a check and the words beside the line
-  (Leo, 2026-11-08). A rule is written once (D17).
+  (Leo, 2026-11-08). A rule is written once (D17). The shop's practice for a
+  240V circuit (a machine asking more than 30A and less than 50A is given a
+  50A breaker) is written once, under 12f in decisions.md ("The shop's
+  practice, where it reaches"), and in code in `src/data/shopPractice.ts`.
 
 ### Imports from Leo's sheet
 

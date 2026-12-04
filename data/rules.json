@@ -57,12 +57,124 @@
           "fact": "appliance.requires.amps",
           "op": "gt",
           "value": "slot.utilities.power.amps"
+        },
+        {
+          "fact": "slot.utilities.power.amps",
+          "op": "ne",
+          "value": 40
         }
       ],
       "params": {
         "amps": "appliance.requires.amps"
       },
-      "scope": "slot"
+      "scope": "slot",
+      "basis": "Item 12f. Leo, 2026-12-02: 「amp-upgrade-shop 加一个条件：换进来的机器正好要 50A。只有 240V 40A 的开口换进 50A 的机器时，才出带括号的那句。」「amp-upgrade 的排除条件和它正好互补：只排除\"240V、40A 的开口、机器要 50A\"这一种，别的照旧出原来那句。」 The engine's conditions all have to hold (no \"or\"), so the plain line's \"not (240V and 40A and 50A)\" is three rules with the same message, each one piece of it: an opening not 40A (amp-upgrade); a 40A opening not 240V (amp-upgrade-40a-not-240v); a 240V 40A opening and a machine not 50A (amp-upgrade-240v-40a-not-50a). Exactly one of the four fires wherever a machine needs more amps than its opening (shopPractice.test.ts)."
+    },
+    {
+      "id": "amp-upgrade-40a-not-240v",
+      "severity": "warning",
+      "messageKey": "rule.ampUpgrade",
+      "when": [
+        {
+          "fact": "appliance.requires.voltage",
+          "op": "eq",
+          "value": "slot.utilities.power.voltage"
+        },
+        {
+          "fact": "appliance.requires.amps",
+          "op": "gt",
+          "value": "slot.utilities.power.amps"
+        },
+        {
+          "fact": "slot.utilities.power.amps",
+          "op": "eq",
+          "value": 40
+        },
+        {
+          "fact": "slot.utilities.power.voltage",
+          "op": "ne",
+          "value": 240
+        }
+      ],
+      "params": {
+        "amps": "appliance.requires.amps"
+      },
+      "scope": "slot",
+      "basis": "Item 12f, one piece of amp-upgrade's plain line (see its basis). Leo, 2026-12-02: 「amp-upgrade-shop 加一个条件：换进来的机器正好要 50A。只有 240V 40A 的开口换进 50A 的机器时，才出带括号的那句。」「amp-upgrade 的排除条件和它正好互补：只排除\"240V、40A 的开口、机器要 50A\"这一种，别的照旧出原来那句。」"
+    },
+    {
+      "id": "amp-upgrade-240v-40a-not-50a",
+      "severity": "warning",
+      "messageKey": "rule.ampUpgrade",
+      "when": [
+        {
+          "fact": "appliance.requires.voltage",
+          "op": "eq",
+          "value": "slot.utilities.power.voltage"
+        },
+        {
+          "fact": "appliance.requires.amps",
+          "op": "gt",
+          "value": "slot.utilities.power.amps"
+        },
+        {
+          "fact": "slot.utilities.power.amps",
+          "op": "eq",
+          "value": 40
+        },
+        {
+          "fact": "slot.utilities.power.voltage",
+          "op": "eq",
+          "value": 240
+        },
+        {
+          "fact": "appliance.requires.amps",
+          "op": "ne",
+          "value": 50
+        }
+      ],
+      "params": {
+        "amps": "appliance.requires.amps"
+      },
+      "scope": "slot",
+      "basis": "Item 12f, one piece of amp-upgrade's plain line (see its basis). Leo, 2026-12-02: 「amp-upgrade-shop 加一个条件：换进来的机器正好要 50A。只有 240V 40A 的开口换进 50A 的机器时，才出带括号的那句。」「amp-upgrade 的排除条件和它正好互补：只排除\"240V、40A 的开口、机器要 50A\"这一种，别的照旧出原来那句。」"
+    },
+    {
+      "id": "amp-upgrade-shop",
+      "severity": "warning",
+      "messageKey": "rule.ampUpgradeShop",
+      "when": [
+        {
+          "fact": "appliance.requires.voltage",
+          "op": "eq",
+          "value": "slot.utilities.power.voltage"
+        },
+        {
+          "fact": "appliance.requires.amps",
+          "op": "gt",
+          "value": "slot.utilities.power.amps"
+        },
+        {
+          "fact": "slot.utilities.power.voltage",
+          "op": "eq",
+          "value": 240
+        },
+        {
+          "fact": "slot.utilities.power.amps",
+          "op": "eq",
+          "value": 40
+        },
+        {
+          "fact": "appliance.requires.amps",
+          "op": "eq",
+          "value": 50
+        }
+      ],
+      "params": {
+        "amps": "appliance.requires.amps"
+      },
+      "scope": "slot",
+      "basis": "Item 12f, Leo, 2026-12-02: 「扩容那句照出，后面带上店里做法。」「只在开口是 240V 40A 时带括号里那半句；别的扩容情况照旧。」 Leo, 2026-12-02: 「amp-upgrade-shop 加一个条件：换进来的机器正好要 50A。只有 240V 40A 的开口换进 50A 的机器时，才出带括号的那句。」「amp-upgrade 的排除条件和它正好互补：只排除\"240V、40A 的开口、机器要 50A\"这一种，别的照旧出原来那句。」 The shop's practice is shopBreakerFor (src/data/shopPractice.ts): a 240V 40A circuit usually has a 50A breaker, so this line fires only for a 50A machine in a 240V 40A opening, and {amps} is always 50 (Leo, 2026-12-02: 「规则用 {amps} 可以，靠上面第一条的条件保证只出 50A。」). Its exact complement is amp-upgrade and its two pieces."
     },
     {
       "id": "dual-fuel",
